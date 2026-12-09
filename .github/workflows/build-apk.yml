@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - '.github/workflows/build-apk.yml'
+      - 'Neon-Slime-*.zip'
 permissions:
   contents: read
 jobs:
@@ -20,15 +20,20 @@ jobs:
           gradle-version: '8.9'
       - name: Extract game
         run: |
-          unzip -q Neon-Slime-5.4-Guest-Engine-Experimental.zip -d extracted
+          archive="$(find . -maxdepth 1 -type f -name 'Neon-Slime-*.zip' | sort -V | tail -n 1)"
+          test -n "$archive"
+          echo "Compiling $archive"
+          unzip -q "$archive" -d extracted
           project="$(find extracted -type d -name android-native -print -quit)"
           test -n "$project"
           echo "ANDROID_PROJECT=$project" >> "$GITHUB_ENV"
+          version="$(basename "$archive" | sed -E 's/^Neon-Slime-([0-9]+\.[0-9]+).*$/\1/')"
+          echo "GAME_VERSION=$version" >> "$GITHUB_ENV"
       - name: Compile APK
         run: gradle -p "$ANDROID_PROJECT" :app:assembleDebug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Neon-Slime-5.4-APK
+          name: Neon-Slime-${{ env.GAME_VERSION }}-APK
           path: extracted/**/android-native/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
