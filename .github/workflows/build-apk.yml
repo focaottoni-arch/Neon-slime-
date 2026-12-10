@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'Neon-Slime-*.zip'
+      - '.github/workflows/build-apk.yml'
 permissions:
   contents: read
 jobs:
@@ -29,6 +30,22 @@ jobs:
           echo "ANDROID_PROJECT=$project" >> "$GITHUB_ENV"
           version="$(basename "$archive" | sed -E 's/^Neon-Slime-([0-9]+\.[0-9]+).*$/\1/')"
           echo "GAME_VERSION=$version" >> "$GITHUB_ENV"
+      - name: Fix Java variable conflict in 5.6
+        if: env.GAME_VERSION == '5.6'
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          p = Path(os.environ["ANDROID_PROJECT"]) / "app/src/main/java/br/neonslime/game/MainActivity.java"
+          s = p.read_text()
+          old = 'JSONObject payload=p.getJSONObject("payload");if(!"sync".equals(payload.optString("action")))'
+          new = 'JSONObject syncPayload=p.getJSONObject("payload");if(!"sync".equals(syncPayload.optString("action")))'
+          if old in s:
+              assert s.count(old) == 1
+              assert s.count('local.syncLocal(payload):syncChannel.request(ep,payload)') == 1
+              s = s.replace(old,new).replace('local.syncLocal(payload):syncChannel.request(ep,payload)','local.syncLocal(syncPayload):syncChannel.request(ep,syncPayload)')
+              p.write_text(s)
+          PY
       - name: Compile APK
         run: gradle -p "$ANDROID_PROJECT" :app:assembleDebug
       - name: Upload APK
