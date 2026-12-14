@@ -1,12 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Charizard">
-  <g id="sombra"><ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b"/></g>
-  <g id="asa-esquerda"><path d="M52 74 43 29 12 19 21 46 15 71 33 65 41 82Z" fill="#ed965d" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 67 38 37 18 27 28 48 21 64 33 59Z" fill="#55a7ab"/></g>
-  <g id="asa-direita"><path d="M76 74 85 29 116 19 107 46 113 71 95 65 87 82Z" fill="#ed965d" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M83 67l7-30 20-10-10 21 7 16-12-5Z" fill="#55a7ab"/></g>
-  <g id="cauda"><path d="M82 95q23 10 32-5 5-7 3-12" fill="none" stroke="#20283d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M82 95q23 10 32-5 5-7 3-12" fill="none" stroke="#e98e53" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="chama-cauda"><path d="M112 83q-8-5-4-14l2 5q-2-11 10-16-3 7 4 13 4 9-4 13Z" fill="#f4774d" stroke="#20283d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M115 80q-4-2-1-7l2 2 3-8q6 10 0 13Z" fill="#ffd77a"/></g>
-  <g id="patas"><path d="M43 92 61 97 55 111H37q-3-10 6-19Zm43 0-19 5 7 14h19q2-8-7-19Z" fill="#dc8551" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="corpo"><path d="M40 60q23-10 47 0l12 28q1 18-33 22-36 0-35-18Z" fill="#ef9a5c" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 64q19-9 28 9l3 16q0 16-19 17-17-2-20-13Z" fill="#f6d7a4"/></g>
-  <g id="cabeca"><path d="M41 39 39 19 52 29 61 26 78 26 88 18 86 38 92 53l-9 12-21 4-18-7-13-8Z" fill="#f4aa67" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="rosto"><circle cx="53" cy="48" r="3.2" fill="#20283d"/><circle cx="77" cy="48" r="3.2" fill="#20283d"/><circle cx="52.3" cy="47.2" r="1" fill="#fff1dd"/><circle cx="76.3" cy="47.2" r="1" fill="#fff1dd"/><path d="M47 43l12 3m12 0 12-3M41 55l16 4 22-3" fill="none" stroke="#915347" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="bracos"><path d="M42 73 26 79l8 9 12-6m39-9 16 6-8 9-12-6" fill="#eb9a5e" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 80l-7 4 10 1m71-5 7 4-10 1Z" fill="#fce3be"/></g>
+  <g id="sombra">
+    <ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b" />
+  </g>
+  <g id="asa-esquerda">
+    <path d="M52 74 43 29 12 19 21 46 15 71 33 65 41 82Z" fill="#ed965d" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M45 67 38 37 18 27 28 48 21 64 33 59Z" fill="#55a7ab" />
+  </g>
+  <g id="asa-direita">
+    <path d="M76 74 85 29 116 19 107 46 113 71 95 65 87 82Z" fill="#ed965d" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M83 67l7-30 20-10-10 21 7 16-12-5Z" fill="#55a7ab" />
+  </g>
+  <g id="cauda">
+    <path d="M82 95q23 10 32-5 5-7 3-12" fill="none" stroke="#20283d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M82 95q23 10 32-5 5-7 3-12" fill="none" stroke="#e98e53" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chama-cauda">
+    <path d="M112 83q-8-5-4-14l2 5q-2-11 10-16-3 7 4 13 4 9-4 13Z" fill="#f4774d" stroke="#20283d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M115 80q-4-2-1-7l2 2 3-8q6 10 0 13Z" fill="#ffd77a" />
+  </g>
+  <g id="patas">
+    <path d="M43 92 61 97 55 111H37q-3-10 6-19Zm43 0-19 5 7 14h19q2-8-7-19Z" fill="#dc8551" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="corpo">
+    <path d="M40 60q23-10 47 0l12 28q1 18-33 22-36 0-35-18Z" fill="#ef9a5c" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M53 64q19-9 28 9l3 16q0 16-19 17-17-2-20-13Z" fill="#f6d7a4" />
+  </g>
+  <g id="cabeca">
+    <path d="M41 39 39 19 52 29 61 26 78 26 88 18 86 38 92 53l-9 12-21 4-18-7-13-8Z" fill="#f4aa67" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="rosto">
+    <circle cx="53" cy="48" r="3.2" fill="#20283d" />
+    <circle cx="77" cy="48" r="3.2" fill="#20283d" />
+    <circle cx="52.3" cy="47.2" r="1" fill="#fff1dd" />
+    <circle cx="76.3" cy="47.2" r="1" fill="#fff1dd" />
+    <path d="M47 43l12 3m12 0 12-3M41 55l16 4 22-3" fill="none" stroke="#915347" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="bracos">
+    <path d="M42 73 26 79l8 9 12-6m39-9 16 6-8 9-12-6" fill="#eb9a5e" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M27 80l-7 4 10 1m71-5 7 4-10 1Z" fill="#fce3be" />
+  </g>
+  <g id="marcas-caracteristicas">
+    <path d="M29 46l-6 3 2-16m74 13 6 3-2-16" fill="none" stroke="#8ddbc5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
 </svg>

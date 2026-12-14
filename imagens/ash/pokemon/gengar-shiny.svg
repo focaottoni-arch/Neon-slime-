@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Gengar Shiny">
+  <g id="sombra">
+    <ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b" />
+  </g>
+  <g id="espinhos">
+    <path d="M26 62 15 47 30 48 23 31 42 34 34 13 56 31l9-10 8 13 22-22-6 25 20-4-7 20 12 4-17 16Z" fill="#f7f3ff" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="corpo">
+    <path d="M31 53q9-24 33-24 27 0 36 24 18 25 2 41-13 18-38 16-27 1-39-17-13-18 6-40Z" fill="#f7f3ff" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="bracos">
+    <path d="M28 66 10 77l15 9 14-1m62-19 18 11-15 9-14-1" fill="#f7f3ff" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="patas">
+    <path d="M38 98q-10 8-4 15l19-3 4-7m32-5q10 8 4 15l-19-3-4-7" fill="#f7f3ff" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="rosto">
+    <path d="M36 53l24 7-11 10-10-3Zm56 0-24 7 11 10 10-3Z" fill="#f37a8c" />
+    <circle cx="52" cy="62" r="2.4" fill="#20283d" />
+    <circle cx="76" cy="62" r="2.4" fill="#20283d" />
+    <path d="M39 74q26 11 51-1-7 20-25 21-18-1-26-20Z" fill="#fffefa" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M52 80l2 7m11-6v9m12-10-2 8" fill="none" stroke="#aa6096" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

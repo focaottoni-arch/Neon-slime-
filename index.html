@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101622">
-<title>NEON SLIME 6.0.5 — Treinador Supremo</title>
+<title>NEON SLIME 6.0.6 — Pokémon e IA</title>
 <style>
 /* Layout scoped to menu, inventory and debuffs. */
 #overlay:has(.map-picker){align-content:start;padding:clamp(10px,2.2vmin,22px);overflow:auto;}
@@ -1751,7 +1751,7 @@ const collisionSelected = Object.fromEntries(Object.values(colisao_catalogo_js_1
 const collisionEngines = Object.fromEntries(Object.values(colisao_catalogo_js_1.collisionCatalog).map(h => [h.id, (0, colisao_motor_js_1.createCollisionHero)(h, { attack: () => attackKey(), player: () => player, enemies: () => enemies, damageScale, area: areaScale, range: () => rangeScale(), interval: attackInterval, hit, status: applyStatus, heal, maxHealth: () => maxHealth(), contain, wave: () => wave, echoCast: (angle, damage, geometry) => shadow51ScheduleEcho(angle, Math.random, { damage, geometry }) })]));
 const ash = (0, motor_js_2.createAsh)({ player: () => player, enemies: () => enemies, damageScale, area: areaScale, range: () => rangeScale(),
     interval: attackInterval, hit, status: applyStatus, contain, summon: () => startingStats().summonDamage / 100,
-    duration: () => startingStats().duration / 100, cooldown: specialTime,
+    duration: () => startingStats().duration / 100, cooldown: specialTime, gengarShiny: () => devRun && modConfig.gengarShiny,
     sound: (id, key) => audio.hero(key === 'movimento_z' ? 'ash_movimento_z' : 'ash_' + id) });
 const dio = (0, motor_js_1.createDio)({ player: () => player, enemies: () => enemies, damageScale, area: areaScale, range: () => rangeScale(), interval: attackInterval, hit, status: applyStatus, contain, heal, maxHealth: () => maxHealth(), sound: id => audio.hero('dio_' + id), timeActive: () => { var _a, _b; return !!((_b = (_a = coop === null || coop === void 0 ? void 0 : coop.engine) === null || _a === void 0 ? void 0 : _a.dioTime) === null || _b === void 0 ? void 0 : _b.call(_a)) || !!(coopEngineMode && coopDioHostStopped); } });
 const dioTimeActive = () => { var _a, _b; return dio.timeActive() || !!((_b = (_a = coop === null || coop === void 0 ? void 0 : coop.engine) === null || _a === void 0 ? void 0 : _a.dioTime) === null || _b === void 0 ? void 0 : _b.call(_a)); };
@@ -1900,7 +1900,7 @@ let difficulty = difficulties[1];
 let start37Stage = "menu";
 function start(selected = classId, replaceSave = false) {
     var _a, _b, _c;
-    if (!replaceSave && !save44Restoring && !coop && !coopEngineMode && save44Read(save44Kind())) {
+    if (!replaceSave && !save44Restoring && !devRequested && !coop && !coopEngineMode && save44Read(save44Kind())) {
         save44NewRun(selected);
         return;
     }
@@ -3110,7 +3110,7 @@ function settings58Panel(key) {
         $('endlessPlay').onclick = () => { endless = true; devRequested = false; chooseMap(); };
     }
     if (key === 'other') {
-        $('devPlay').onclick = () => { devRequested = true; chooseMap(); };
+        $('devPlay').onclick = developmentMenu;
     }
     if (key === 'other') {
         $('book').onclick = () => book();
@@ -3128,12 +3128,19 @@ function settings58Panel(key) {
     }
 }
 $('exitTraining').onclick = menu;
+function developmentMenu() {
+    screen('<section class="chaos45-panel"><h2>Desenvolvimento</h2><button id="devNormal" class="primary">Sobrevivência</button><button id="devInfinite" class="secondary">Infinito</button><button id="devModeBack" class="secondary">Voltar</button></section>');
+    const pick = infinite => { endless = infinite; devRequested = true; chooseMap(); };
+    $('devNormal').onclick = () => pick(false);
+    $('devInfinite').onclick = () => pick(true);
+    $('devModeBack').onclick = () => settings58Panel('other');
+}
 function chooseMap() {
     screen(`<section class="map-picker"><header><h2>Escolha o mapa</h2><button class="secondary" id="mapBack">Voltar</button></header><div class="world-grid"><button class="secondary world-card" id="selectMap"><img src="imagens/arena-neon-preview.png" alt="Arena Neon"><b>Arena Neon</b><small>9 regiões conectadas</small><small>Boss secreto: Zeus</small></button><button class="secondary world-card" id="selectOoo"><img src="imagens/ooo/mapa_ooo-preview.png" alt="Terra de Ooo"><b>Terra de Ooo</b><small>9 regiões · 40 criaturas exclusivas</small><small>Boss secreto: GOLB</small></button><button class="secondary world-card" id="selectShibuya"><img src="imagens/shibuya/map/minimap.svg" alt="Shibuya"><b>Shibuya</b><small>9 regiões · prévia experimental</small></button></div></section>`);
     $('selectShibuya').onclick = () => { selectMap('Shibuya'); chooseCharacter(); };
     $('selectMap').onclick = () => { selectMap('Arena Neon'); chooseCharacter(); };
     $('selectOoo').onclick = () => { selectMap('Terra de Ooo'); chooseCharacter(); };
-    $('mapBack').onclick = menu;
+    $('mapBack').onclick = devRequested ? developmentMenu : menu;
 }
 const characterButtons = [
     ['luffy', 'selectLuffy', '👒'], ['candy', 'selectCandy', '👑'], ['killua', 'selectKillua', '⚡'],
@@ -17340,13 +17347,13 @@ exports.ashCards = [
 ];
 
 }],
-"personagens/ash/motor.js":[{"../alvos-invocacoes.js":"personagens/alvos-invocacoes.js","../treinador_supremo/config.js":"personagens/treinador_supremo/config.js","./config.js":"personagens/ash/config.js"},function(module,exports,require,__moduleUrl){
+"personagens/ash/motor.js":[{"./locomocao.js":"personagens/ash/locomocao.js","../treinador_supremo/config.js":"personagens/treinador_supremo/config.js","./config.js":"personagens/ash/config.js"},function(module,exports,require,__moduleUrl){
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.createAsh = createAsh;
 exports.drawAshBody = drawAshBody;
 exports.drawAshTeam = drawAshTeam;
-const alvos_invocacoes_js_1 = require("../alvos-invocacoes.js");
+const locomocao_js_1 = require("./locomocao.js");
 const config_js_1 = require("../treinador_supremo/config.js");
 const config_js_2 = require("./config.js");
 const TAU = Math.PI * 2, CELL = 180, EPS = .001, LEASH = 480;
@@ -17388,6 +17395,7 @@ function createAsh(g, kit = null) {
     let b = {}, clock = 0, ready = 0, throwAt = -10, poseAt = -10, z = null, zReady = 0, decisionAt = 0, command = null;
     let controlled = new WeakMap();
     const team = new Map(), grid = new Map(), fx = [], pending = [], fxPool = [], projectilePool = [];
+    const squad = [], assignments = new Map();
     const player = () => g.player();
     const pikachuDamage = () => rawDamage * scale(first);
     const scale = id => { var _a, _b; return g.damageScale() * ((_b = (_a = g.summon) === null || _a === void 0 ? void 0 : _a.call(g)) !== null && _b !== void 0 ? _b : 1) * shiny() * (kit ? kit.damage(id, b) : 1 + (b.ash_laco_pokemon ? .15 : 0) + (b.ash_mestre_pokemon ? .25 : 0) + (id === 'pikachu' && b.ash_carga_eletrica ? .25 : 0)); };
@@ -17412,6 +17420,8 @@ function createAsh(g, kit = null) {
         z = command = null;
         team.clear();
         grid.clear();
+        squad.length = 0;
+        assignments.clear();
         pending.length = projectilePool.length = 0;
         fx.length = fxPool.length = 0;
     }
@@ -17419,7 +17429,7 @@ function createAsh(g, kit = null) {
         const p = player(), a = slot * 2.399963;
         const member = { id, slot, x: p.x + Math.cos(a) * 25, y: p.y + Math.sin(a) * 25, angle: 0, state: 'IDLE', since: clock,
             r: Math.max(5, roster[id].scale * 9), next: clock + (id === first ? 0 : .45), special: {}, specialTurn: 0, expires: Infinity, reappear: clock, active: false, turn: 0,
-            boosted: 0, guard: 0, target: null, cast: null };
+            boosted: 0, guard: 0, target: null, cast: null, vx: 0, vy: 0, stride: 0, facing: 1, scanAt: 0, spawnAt: clock - .4, returning: false };
         team.set(id, member);
         return member;
     }
@@ -17447,27 +17457,40 @@ function createAsh(g, kit = null) {
                 grid.set(key, [e]);
         }
     }
-    function choose(member, trainer, candidates, squad) {
-        const id = member.id, guard = id === 'snorlax';
-        return (0, alvos_invocacoes_js_1.summonTarget)(member, trainer, candidates, squad, guard ? 150 : LEASH, Infinity, e => {
-            var _a, _b;
-            let score = 0;
+    function choose(member, trainer, candidates) {
+        var _a, _b, _c;
+        const id = member.id, guard = id === 'snorlax', homeAngle = member.slot * 2.399963;
+        let best = null, bestScore = Infinity;
+        for (const e of candidates) {
+            const fromTrainer = span(trainer, e);
+            if (e.hp <= 0 || fromTrainer > (guard ? 150 : LEASH))
+                continue;
+            const crowd = ((_a = assignments.get(e)) !== null && _a !== void 0 ? _a : 0) - (member.target === e ? 1 : 0);
+            let score = span(member, e) * (e.boss ? .75 : 1) + crowd * (e.boss ? 24 : 67);
+            if (!e.boss && fromTrainer > 35)
+                score += (1 - Math.cos(unit(trainer, e) - homeAngle)) * 24;
+            if (e === member.target)
+                score -= 36;
             if (id === first) {
-                score += span(trainer, e) * .5;
+                score += fromTrainer * .5;
                 if (command && clock < command.until)
                     score += (1 - Math.cos(unit(trainer, e) - command.angle)) * 85;
             }
             if (guard)
-                score += span(trainer, e);
+                score += fromTrainer;
             if (id === 'ash_greninja' && e.boss)
                 score -= 140;
             if (id === 'mega_lucario' && (e.boss || e.armored))
                 score -= 80;
             if (id === 'charizard' || id === 'krookodile' || id === 'dragonite') {
-                score -= Math.min(9, (_b = (_a = grid.get(Math.floor(e.x / CELL) + ',' + Math.floor(e.y / CELL))) === null || _a === void 0 ? void 0 : _a.length) !== null && _b !== void 0 ? _b : 0) * 8;
+                score -= Math.min(9, (_c = (_b = grid.get(Math.floor(e.x / CELL) + ',' + Math.floor(e.y / CELL))) === null || _b === void 0 ? void 0 : _b.length) !== null && _c !== void 0 ? _c : 0) * 8;
             }
-            return score;
-        });
+            if (score < bestScore) {
+                best = e;
+                bestScore = score;
+            }
+        }
+        return best;
     }
     function syncTeam() {
         var _a, _b, _c, _d;
@@ -17484,11 +17507,16 @@ function createAsh(g, kit = null) {
             if (member.active && clock >= member.expires) {
                 member.active = false;
                 member.cast = member.target = null;
+                (0, locomocao_js_1.stopPokemon)(member);
                 set(member, 'RETURN');
                 emit(id, 'pokebola', member, player(), .42, 'return');
             }
             else if (!member.active && clock >= member.reappear) {
                 member.active = true;
+                member.spawnAt = clock;
+                member.scanAt = clock;
+                member.returning = false;
+                (0, locomocao_js_1.stopPokemon)(member);
                 delete member.special.julgamento_supremo;
                 member.reappear = config.period ? clock + config.period : Infinity;
                 member.expires = config.stay ? clock + config.stay * (b.ash_treinamento ? 1.15 : 1) * ((_c = (_b = g.duration) === null || _b === void 0 ? void 0 : _b.call(g)) !== null && _c !== void 0 ? _c : 1) : Infinity;
@@ -17504,13 +17532,9 @@ function createAsh(g, kit = null) {
             }
         }
     }
-    function moveToward(member, anchor, dt, mult = 1) {
-        const distance = span(member, anchor);
-        if (distance < 2)
-            return;
-        const speed = roster[member.id].move * shiny() * (kit && member.id === first && b.sup_sombra_veloz ? 1.15 : 1) * (member.boosted > clock ? 1.2 : 1) * mult;
-        member.angle = unit(member, anchor);
-        place(member, toward(member, member.angle, Math.min(distance, speed * dt)));
+    function moveToward(member, anchor, dt, settle = 3) {
+        const speed = roster[member.id].move * shiny() * (kit && member.id === first && b.sup_sombra_veloz ? 1.15 : 1) * (member.boosted > clock ? 1.2 : 1);
+        (0, locomocao_js_1.advancePokemon)(member, anchor, squad, speed, dt, g.contain, settle);
     }
     function selectedMove(member) {
         var _a, _b;
@@ -17734,9 +17758,9 @@ function createAsh(g, kit = null) {
         }
     }
     function tick(dt) {
-        var _a, _b;
+        var _a, _b, _c, _d, _e;
         const p = player();
-        if (!p || p.hp <= 0)
+        if (!p || p.hp <= 0 || !(dt > 0))
             return;
         clock += dt;
         if (kit && b.sup_shiny && clock >= shinyReady) {
@@ -17745,21 +17769,38 @@ function createAsh(g, kit = null) {
             (_a = g.sound) === null || _a === void 0 ? void 0 : _a.call(g, 'shiny', 'activate');
         }
         syncTeam();
+        squad.length = 0;
+        for (const member of team.values())
+            if (member.active)
+                squad.push(member);
         if (clock >= decisionAt) {
             index();
             decisionAt = clock + .075;
-            const squad = [...team.values()].filter(member => member.active);
             const candidates = nearby(grid, p, LEASH);
+            assignments.clear();
             for (const member of squad) {
-                if (!member.cast)
-                    member.target = choose(member, p, candidates, squad);
+                if (member.target)
+                    assignments.set(member.target, ((_b = assignments.get(member.target)) !== null && _b !== void 0 ? _b : 0) + 1);
+            }
+            for (const member of squad) {
+                if (member.cast || member.returning)
+                    continue;
+                if (((_c = member.target) === null || _c === void 0 ? void 0 : _c.hp) > 0 && clock < member.scanAt)
+                    continue;
+                const previous = member.target;
+                member.target = choose(member, p, candidates);
+                member.scanAt = clock + .13 + (member.slot % 4) * .035;
+                if (previous)
+                    assignments.set(previous, assignments.get(previous) - 1);
+                if (member.target)
+                    assignments.set(member.target, ((_d = assignments.get(member.target)) !== null && _d !== void 0 ? _d : 0) + 1);
             }
         }
-        for (const member of team.values()) {
-            if (!member.active)
-                continue;
+        for (const member of squad) {
             if (member.cast) {
                 const c = member.cast;
+                if (!c.fired)
+                    (0, locomocao_js_1.facePokemon)(member, unit(member, c.target.hp > 0 ? c.target : c.point), dt);
                 if (!c.fired && clock >= c.at) {
                     c.fired = true;
                     set(member, 'ATTACK');
@@ -17772,38 +17813,59 @@ function createAsh(g, kit = null) {
                 continue;
             }
             if (member.id === 'pikachu' && z) {
+                (0, locomocao_js_1.stopPokemon)(member);
                 set(member, 'CHARGE');
                 continue;
             }
-            const enemy = member.target;
-            const home = toward(p, member.slot * 2.399963 + (member.id === 'gengar' ? Math.sin(clock * 3) * .4 : 0), 27 + member.slot % 4 * 12);
-            if (span(member, p) > 540) {
+            const home = (0, locomocao_js_1.pokemonHome)(member, p, clock), distance = span(member, p);
+            const leash = member.id === 'snorlax' ? 235 : LEASH + 95;
+            if (distance > Math.max(1100, leash * 2)) {
                 place(member, home);
+                (0, locomocao_js_1.stopPokemon)(member);
                 member.target = null;
-                set(member, 'FOLLOW');
-                continue;
+                member.returning = false;
             }
+            if (distance > leash)
+                member.returning = true;
+            if (member.returning) {
+                member.target = null;
+                if (distance < 150)
+                    member.returning = false;
+                else {
+                    set(member, 'RETURN');
+                    moveToward(member, home, dt);
+                    continue;
+                }
+            }
+            const enemy = member.target;
             if (!enemy || enemy.hp <= 0) {
-                set(member, span(member, home) < 5 ? 'IDLE' : 'FOLLOW');
+                const resting = span(member, home) < 6 && Math.hypot(member.vx, member.vy) < 12;
+                set(member, resting ? 'IDLE' : 'FOLLOW');
                 moveToward(member, home, dt);
                 continue;
             }
             const move = selectedMove(member);
-            if (span(member, enemy) > approachRange(member, move) + ((_b = enemy.r) !== null && _b !== void 0 ? _b : 0)) {
+            const reach = approachRange(member, move) + ((_e = enemy.r) !== null && _e !== void 0 ? _e : 0);
+            if (span(member, enemy) > reach) {
+                const lane = unit(enemy, member) + Math.sin(member.slot * 2.399963) * .15;
                 set(member, 'MOVE');
-                moveToward(member, enemy, dt);
+                moveToward(member, toward(enemy, lane, reach * .63), dt);
                 continue;
             }
             if (clock < member.next) {
+                const lane = unit(enemy, home);
+                const position = toward(enemy, lane, reach * .68);
                 set(member, 'RECOVERY');
+                moveToward(member, position, dt, 8);
                 continue;
             }
+            (0, locomocao_js_1.stopPokemon)(member);
             member.turn++;
             if (kit && move.cd) {
                 member.special[move.key] = clock + move.cd;
                 member.specialTurn = (roster[member.id].moves.indexOf(move)) % (roster[member.id].moves.length - 1);
             }
-            member.angle = unit(member, enemy);
+            (0, locomocao_js_1.facePokemon)(member, unit(member, enemy), .09);
             set(member, 'CHARGE');
             member.cast = { move, target: enemy, point: point(enemy.x, enemy.y), at: clock + move.wind,
                 end: clock + move.wind + Math.min(.56, move.life) };
@@ -17838,13 +17900,21 @@ function createAsh(g, kit = null) {
         return true;
     }
     function visuals() {
-        return { shots: [], effects: [], ash: { clock, form: form(), supreme: !!kit, shiny: shiny() > 1, squad: [...team.values()].filter(p => p.active).map(p => {
-                    var _a, _b;
-                    return ({
-                        id: p.id, x: p.x, y: p.y, angle: p.angle, state: p.state, age: clock - p.since,
-                        move: (_a = p.cast) === null || _a === void 0 ? void 0 : _a.move.key, shape: (_b = p.cast) === null || _b === void 0 ? void 0 : _b.move.shape, guard: p.guard > clock, boost: p.boosted > clock
-                    });
-                }), fx: fx.map(e => ({ ...e, age: clock - e.at })), projectiles: pending.filter(e => e.type !== 'field' && e.type !== 'channel').map(e => ({ id: e.id, key: e.key, x: e.x, y: e.y, angle: e.angle, type: e.type })) } };
+        var _a;
+        const visible = member => {
+            var _a, _b;
+            return ({
+                id: member.id, x: member.x, y: member.y, angle: member.angle, state: member.state, age: clock - member.since,
+                move: (_a = member.cast) === null || _a === void 0 ? void 0 : _a.move.key, shape: (_b = member.cast) === null || _b === void 0 ? void 0 : _b.move.shape, guard: member.guard > clock, boost: member.boosted > clock,
+                stride: member.stride, pace: Math.min(1, Math.hypot(member.vx, member.vy) / roster[member.id].move), facing: member.facing,
+                presence: member.active ? clamp((clock - member.spawnAt) / .24, 0, 1) : 1 - clamp((clock - member.since) / .24, 0, 1)
+            });
+        };
+        const members = [...team.values()];
+        return { shots: [], effects: [], ash: { clock, form: form(), supreme: !!kit, shiny: shiny() > 1, gengarShiny: !!((_a = g.gengarShiny) === null || _a === void 0 ? void 0 : _a.call(g)),
+                squad: members.filter(p => p.active).map(visible),
+                departures: members.filter(p => !p.active && p.state === 'RETURN' && clock - p.since < .24).map(visible),
+                fx: fx.map(e => ({ ...e, age: clock - e.at })), projectiles: pending.filter(e => e.type !== 'field' && e.type !== 'channel').map(e => ({ id: e.id, key: e.key, x: e.x, y: e.y, angle: e.angle, type: e.type })) } };
     }
     function draw(ctx, opacity = 1, _particles, local = true) { drawAshTeam(ctx, visuals().ash, opacity, local); }
     function clearShots() { fx.length = pending.length = projectilePool.length = 0; for (const p of team.values())
@@ -17874,8 +17944,9 @@ function createAsh(g, kit = null) {
     }
     function rosterList() {
         return Object.entries(roster).map(([id, data]) => {
+            var _a;
             const m = team.get(id);
-            return { id, name: data.name, rank: data.rank, unlocked: id === first || !!b[prefix + id], active: !!(m === null || m === void 0 ? void 0 : m.active), left: (m === null || m === void 0 ? void 0 : m.active) ? m.expires - clock : m ? m.reappear - clock : 0, shiny: shiny() > 1 };
+            return { id, name: data.name, rank: data.rank, unlocked: id === first || !!b[prefix + id], active: !!(m === null || m === void 0 ? void 0 : m.active), left: (m === null || m === void 0 ? void 0 : m.active) ? m.expires - clock : m ? m.reappear - clock : 0, shiny: shiny() > 1 || (id === 'gengar' && !!((_a = g.gengarShiny) === null || _a === void 0 ? void 0 : _a.call(g))) };
         });
     }
     return { reset, tick, fire, draw, visuals, form, skills, transform, checkpoint, restore, rosterList, drawHero(ctx) { if (!kit)
@@ -17975,44 +18046,52 @@ function drawPokeball(ctx, x, y, r, time) {
     ctx.restore();
 }
 function drawAshTeam(ctx, state, opacity = 1, local = true) {
-    var _a, _b;
+    var _a, _b, _c, _d, _e, _f, _g, _h, _j;
     if (!state)
         return;
     const time = state.clock, asset = state.supreme ? config_js_1.supremeKit.asset : 'imagens/ash/', models = state.supreme ? config_js_1.supremePartners : config_js_2.partners;
     ctx.save();
     ctx.globalAlpha *= opacity;
-    for (const s of state.squad) {
+    for (const s of [...state.squad, ...((_a = state.departures) !== null && _a !== void 0 ? _a : [])]) {
         const config = models[s.id];
         if (!config)
             continue;
         const size = 48 * config.scale;
-        const air = state.supreme || s.id === 'charizard' || s.id === 'dragonite' || s.id === 'gengar';
+        const style = (0, locomocao_js_1.motionStyle)(s.id), pace = (_b = s.pace) !== null && _b !== void 0 ? _b : 0, stride = (_c = s.stride) !== null && _c !== void 0 ? _c : 0, presence = (_d = s.presence) !== null && _d !== void 0 ? _d : 1;
         const dig = s.shape === 'dig' && s.state === 'CHARGE';
         const jump = s.shape === 'slam' && s.state === 'CHARGE' ? Math.sin(clamp(s.age / .5, 0, 1) * Math.PI) * 16 : 0;
         const zJump = s.id === 'pikachu' && state.form ? Math.sin(time * 10) ** 2 * 11 : 0;
-        const y = s.y - size * .18 + (air ? -8 : 0) - jump - zJump + Math.sin(time * 7 + s.x * .02) * (air ? 2.7 : 1.1);
+        const idle = Math.sin(time * (style.lift ? 4.8 : 3.8) + s.x * .04) * style.idle;
+        const step = (style.lift ? Math.sin(stride) : Math.abs(Math.sin(stride)) * -1) * style.step * pace;
+        const strike = s.state === 'ATTACK' ? Math.sin(clamp(s.age / .17, 0, 1) * Math.PI) * size * .1 : 0;
+        const y = s.y - size * .18 - style.lift - jump - zJump + idle + step - (1 - presence) * 5;
+        ctx.save();
+        ctx.globalAlpha *= presence;
         ring(ctx, s.x, s.y + 3, size * .31, local ? '#93e4a6' : '#80b6f4', .72);
         if (s.guard || s.boost)
             ring(ctx, s.x, s.y + 1, size * .52, config.tone, .85);
         ctx.save();
-        ctx.translate(s.x, y);
+        ctx.translate(s.x + Math.cos((_e = s.angle) !== null && _e !== void 0 ? _e : 0) * strike, y + Math.sin((_f = s.angle) !== null && _f !== void 0 ? _f : 0) * strike * .6);
+        const grow = .74 + .26 * presence;
+        ctx.scale(grow, grow);
         if (dig) {
             ctx.globalAlpha *= .42;
             ctx.scale(1, .55);
         }
-        ctx.scale(Math.cos((_a = s.angle) !== null && _a !== void 0 ? _a : 0) < 0 ? -1 : 1, 1);
+        ctx.scale((_g = s.facing) !== null && _g !== void 0 ? _g : (Math.cos((_h = s.angle) !== null && _h !== void 0 ? _h : 0) < 0 ? -1 : 1), 1);
         const file = s.id === 'pikachu' && state.form ? 'pikachu_z' : s.id;
-        const facing = s.state === 'ATTACK' ? Math.sin(s.age * 16) * .12 : 0;
+        const tilt = strike * .027 + Math.sin(stride) * pace * (style.lift ? .07 : .04);
         const layers = ['pikachu-cauda-move', 'pikachu-patas-move', 'pikachu-corpo', 'pikachu-orelhas-move'];
+        const shinyModel = state.shiny || (s.id === 'gengar' && state.gengarShiny);
         if (file === 'pikachu' && layers.every(id => art('imagens/ash/pokemon/' + id + '.svg').naturalWidth)) {
-            paint(ctx, 'imagens/ash/pokemon/pikachu-cauda-move.svg', Math.sin(time * 9) * .7, 0, size, facing);
-            paint(ctx, 'imagens/ash/pokemon/pikachu-patas-move.svg', 0, Math.sin(time * 12) * .4, size, facing);
-            paint(ctx, 'imagens/ash/pokemon/pikachu-corpo.svg', 0, 0, size, facing);
-            paint(ctx, 'imagens/ash/pokemon/pikachu-orelhas-move.svg', 0, Math.sin(time * 8) * .55, size, facing);
+            paint(ctx, 'imagens/ash/pokemon/pikachu-cauda-move.svg', Math.sin(time * 9) * .7, 0, size, tilt);
+            paint(ctx, 'imagens/ash/pokemon/pikachu-patas-move.svg', 0, Math.sin(stride) * pace * 1.1, size, tilt);
+            paint(ctx, 'imagens/ash/pokemon/pikachu-corpo.svg', 0, 0, size, tilt);
+            paint(ctx, 'imagens/ash/pokemon/pikachu-orelhas-move.svg', 0, Math.sin(time * 8) * .55, size, tilt);
         }
         else
-            paint(ctx, asset + 'pokemon/' + file + (state.shiny ? '-shiny' : '') + '.svg', 0, 0, size, facing);
-        if (state.shiny) {
+            paint(ctx, asset + 'pokemon/' + file + (shinyModel ? '-shiny' : '') + '.svg', 0, 0, size, tilt);
+        if (shinyModel) {
             ctx.fillStyle = '#fff3ba';
             const a = time * 2 + s.x;
             for (let i = 0; i < 3; i++) {
@@ -18021,6 +18100,7 @@ function drawAshTeam(ctx, state, opacity = 1, local = true) {
                 ctx.fillRect(x, y - 2, 1, 5);
             }
         }
+        ctx.restore();
         ctx.restore();
     }
     for (const e of state.fx) {
@@ -18060,7 +18140,7 @@ function drawAshTeam(ctx, state, opacity = 1, local = true) {
         paint(ctx, file, e.x + (e.toX - e.x) * center, e.y + (e.toY - e.y) * center, charge ? 22 + 33 * progress : clamp(distance * .7, 46, 174), angle + (charge ? progress * .2 : 0));
         ctx.restore();
     }
-    for (const e of (_b = state.projectiles) !== null && _b !== void 0 ? _b : []) {
+    for (const e of (_j = state.projectiles) !== null && _j !== void 0 ? _j : []) {
         const config = models[e.id];
         if (!config)
             continue;
@@ -18072,29 +18152,76 @@ function drawAshTeam(ctx, state, opacity = 1, local = true) {
 }
 
 }],
-"personagens/alvos-invocacoes.js":[{},function(module,exports,require,__moduleUrl){
+"personagens/ash/locomocao.js":[{},function(module,exports,require,__moduleUrl){
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.summonTarget = summonTarget;
-const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
-// Favor nearby enemies and bosses without sending every summon after one target.
-function summonTarget(unit, origin, candidates, squad, leash, limit, adjust) {
-    var _a;
-    let best = null, bestScore = limit;
-    for (const enemy of candidates) {
-        if (enemy.hp <= 0 || distance(origin, enemy) > leash)
+exports.motionStyle = void 0;
+exports.pokemonHome = pokemonHome;
+exports.facePokemon = facePokemon;
+exports.stopPokemon = stopPokemon;
+exports.advancePokemon = advancePokemon;
+const WALK = { accel: 12, turn: 12, brake: 8, step: 1.3, lift: 0, idle: .5 };
+const RUN = { accel: 16, turn: 16, brake: 9, step: 2.4, lift: 0, idle: .5 };
+const HEAVY = { accel: 8, turn: 8, brake: 6, step: 1.65, lift: 0, idle: .45 };
+const FLY = { accel: 8, turn: 8, brake: 6, step: 2.6, lift: 9, idle: 1.7 };
+const FLOAT = { accel: 7, turn: 10, brake: 5, step: .95, lift: 6, idle: 2.1 };
+const GLIDE = { accel: 7, turn: 7, brake: 6, step: 1.4, lift: 8, idle: 1.1 };
+const styles = {
+    pikachu: RUN, krookodile: WALK, snorlax: HEAVY, gengar: FLOAT, charizard: FLY, dragonite: FLY, mega_lucario: RUN, ash_greninja: RUN,
+    darkrai: FLOAT, raikou: RUN, moltres: FLY, articuno: GLIDE, zapdos: FLY, mew: FLOAT, mewtwo: FLOAT, ho_oh: FLY, groudon: HEAVY, kyogre: GLIDE,
+    dialga: HEAVY, palkia: WALK, giratina: GLIDE, hoopa: FLOAT, rayquaza: GLIDE, arceus: WALK
+};
+const turn = Math.PI * (3 - Math.sqrt(5));
+const motionStyle = id => { var _a; return (_a = styles[id]) !== null && _a !== void 0 ? _a : WALK; };
+exports.motionStyle = motionStyle;
+function pokemonHome(member, trainer, clock) {
+    const heading = member.slot * turn;
+    const radius = member.id === 'snorlax' ? 30 : 40 + Math.sqrt(member.slot) * 15;
+    const orbit = Math.sin(clock * .9 + heading) * .14;
+    return { x: trainer.x + Math.cos(heading + orbit) * radius, y: trainer.y + Math.sin(heading + orbit) * radius * .84 };
+}
+function facePokemon(member, angle, dt) {
+    const delta = angle - member.angle;
+    member.angle += Math.atan2(Math.sin(delta), Math.cos(delta)) * (1 - Math.exp(-(0, exports.motionStyle)(member.id).turn * dt));
+    const horizontal = Math.cos(member.angle);
+    if (Math.abs(horizontal) > .24)
+        member.facing = horizontal < 0 ? -1 : 1;
+}
+function stopPokemon(member) {
+    member.vx = member.vy = 0;
+}
+function advancePokemon(member, destination, squad, speed, dt, contain, settle = 3) {
+    const style = (0, exports.motionStyle)(member.id);
+    const dx = destination.x - member.x, dy = destination.y - member.y, distance = Math.hypot(dx, dy);
+    const desired = Math.min(speed, Math.max(0, distance - settle) * style.brake);
+    let vx = distance > 0 ? dx * desired / distance : 0, vy = distance > 0 ? dy * desired / distance : 0;
+    for (const ally of squad) {
+        if (ally === member)
             continue;
-        let assigned = 0;
-        for (const ally of squad)
-            if (ally !== unit && ally.target === enemy)
-                assigned++;
-        const score = distance(unit, enemy) * (enemy.boss ? .75 : 1) + assigned * 22 + ((_a = adjust === null || adjust === void 0 ? void 0 : adjust(enemy)) !== null && _a !== void 0 ? _a : 0);
-        if (score < bestScore) {
-            best = enemy;
-            bestScore = score;
-        }
+        const ax = member.x - ally.x, ay = member.y - ally.y;
+        const space = (member.r + ally.r) * .95 + 5;
+        if (Math.abs(ax) >= space || Math.abs(ay) >= space)
+            continue;
+        const gap = Math.hypot(ax, ay);
+        if (gap >= space)
+            continue;
+        const repel = (space - gap) * 6;
+        const fallback = (member.slot + ally.slot) * turn + (member.slot < ally.slot ? Math.PI : 0);
+        vx += (gap > .01 ? ax / gap : Math.cos(fallback)) * repel;
+        vy += (gap > .01 ? ay / gap : Math.sin(fallback)) * repel;
     }
-    return best;
+    const cap = Math.max(1, Math.hypot(vx, vy) / speed);
+    const blend = 1 - Math.exp(-style.accel * dt);
+    const x = member.x, y = member.y;
+    member.x += (member.vx += (vx / cap - member.vx) * blend) * dt;
+    member.y += (member.vy += (vy / cap - member.vy) * blend) * dt;
+    contain === null || contain === void 0 ? void 0 : contain(member);
+    member.vx = (member.x - x) / dt;
+    member.vy = (member.y - y) / dt;
+    const pace = Math.hypot(member.vx, member.vy);
+    member.stride = (member.stride + pace * dt * (style.lift ? .048 : .085)) % (Math.PI * 2);
+    if (pace > 12)
+        facePokemon(member, Math.atan2(member.vy, member.vx), dt);
 }
 
 }],
@@ -22413,7 +22540,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.modDefaults = void 0;
 exports.showNeonMod = showNeonMod;
 const modDefaults = () => ({
-    invincible: false, oneHit: false, noCooldown: false, infiniteLife: false, autoAttack: false, autoXP: false,
+    gengarShiny: false, invincible: false, oneHit: false, noCooldown: false, infiniteLife: false, autoAttack: false, autoXP: false,
     speed: 1, xp: 1, enemySpeed: 1, breakTime: 10, freeze: false, noSpawn: false, zoneBosses: true,
     roundDrop: 20, zoneDrop: 5, ignore: false, holdForm: false, unlockAttacks: false, forcedRank: null, forcedCard: null,
     hitboxes: false, reach: false, damageNumbers: false, status: false, fps: false, entities: false, particles: false, projectiles: false, stats: {}
@@ -22636,6 +22763,8 @@ function showNeonMod(root, api, state) {
         var _a, _b;
         const g = group('Personagem');
         const current = api.info().hero;
+        if (current === 'ash')
+            toggle(g, 'Gengar Shiny (visual)', 'gengarShiny');
         const id = select(g, 'Personagem', heroItems(), (_a = state.hero) !== null && _a !== void 0 ? _a : current, v => { state.hero = v; state.heroAttack = null; state.form = null; refresh(); });
         const preview = el('canvas');
         preview.width = 150;
@@ -26887,6 +27016,32 @@ function createShadows(game) {
             monarch = Math.max(monarch, 31); }, extendForm: () => { if (monarch > 30)
             monarch += 30; }, reset, fire, tick, defeated, transform, disable, test, draw, drawHero, movement, tempo, attackDamage, area,
         active, tired, clock: () => monarch };
+}
+
+}],
+"personagens/alvos-invocacoes.js":[{},function(module,exports,require,__moduleUrl){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.summonTarget = summonTarget;
+const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+// Favor nearby enemies and bosses without sending every summon after one target.
+function summonTarget(unit, origin, candidates, squad, leash, limit, adjust) {
+    var _a;
+    let best = null, bestScore = limit;
+    for (const enemy of candidates) {
+        if (enemy.hp <= 0 || distance(origin, enemy) > leash)
+            continue;
+        let assigned = 0;
+        for (const ally of squad)
+            if (ally !== unit && ally.target === enemy)
+                assigned++;
+        const score = distance(unit, enemy) * (enemy.boss ? .75 : 1) + assigned * 22 + ((_a = adjust === null || adjust === void 0 ? void 0 : adjust(enemy)) !== null && _a !== void 0 ? _a : 0);
+        if (score < bestScore) {
+            best = enemy;
+            bestScore = score;
+        }
+    }
+    return best;
 }
 
 }],

@@ -1,11 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Dragonite">
-  <g id="sombra"><ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b"/></g>
-  <g id="asas"><path d="M44 65 19 46l1 27 15-4 13 9Zm40 0 25-19-1 27-15-4-13 9Z" fill="#789f92" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 52l18 15-9-2-9 4Zm84 0L88 67l9-2 9 4Z" fill="#a5ceab"/></g>
-  <g id="cauda"><path d="M81 91q17 9 35-6 1 13-18 22-14 2-24-7Z" fill="#e8a95f" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="antenas"><path d="M48 35Q43 18 35 13m45 22q5-17 13-22" fill="none" stroke="#a7794a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 35Q43 18 35 13m45 22q5-17 13-22" fill="none" stroke="#f5c475" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="corpo"><path d="M41 65q24-12 46 0 16 14 11 33-9 14-34 13-24 1-33-13-6-18 10-33Z" fill="#f0ac5b" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 69q13-9 29 0 12 15 6 28-10 14-33 5-13-11-2-33Z" fill="#f6dda4"/><path d="M49 81q15-3 32 0m-34 9q16-2 36 0m-29 9h24" fill="none" stroke="#d7a964" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="patas"><path d="M35 94q-9 7-3 16h20l7-8m34-8q9 7 3 16H76l-7-8" fill="#e7a55f" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="bracos"><path d="M40 71 26 77q-5 9 7 12l10-7m45-11 14 6q5 9-7 12l-10-7" fill="#edb469" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="cabeca"><path d="M36 49q-1-22 25-24 23-3 30 13 12 13 0 24-13 11-34 9-23-4-21-22Z" fill="#f3b96c" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <g id="rosto"><circle cx="52" cy="49" r="3.2" fill="#20283d"/><circle cx="77" cy="49" r="3.2" fill="#20283d"/><circle cx="51.3" cy="48.2" r="1" fill="#fff1dd"/><circle cx="76.3" cy="48.2" r="1" fill="#fff1dd"/><path d="M58 56q9-5 16 0l-3 7H58Z" fill="#f9d28d"/><path d="M56 61q9 6 17 1" fill="none" stroke="#925c48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g id="expressao-ataque" visibility="hidden"><path d="M46 45l10 2m16 0 11-3" fill="none" stroke="#6d4646" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g id="sombra">
+    <ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b" />
+  </g>
+  <g id="asas">
+    <path d="M44 65 19 46l1 27 15-4 13 9Zm40 0 25-19-1 27-15-4-13 9Z" fill="#789f92" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M22 52l18 15-9-2-9 4Zm84 0L88 67l9-2 9 4Z" fill="#a5ceab" />
+  </g>
+  <g id="cauda">
+    <path d="M81 91q17 9 35-6 1 13-18 22-14 2-24-7Z" fill="#e8a95f" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="antenas">
+    <path d="M48 35Q43 18 35 13m45 22q5-17 13-22" fill="none" stroke="#a7794a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M48 35Q43 18 35 13m45 22q5-17 13-22" fill="none" stroke="#f5c475" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="corpo">
+    <path d="M41 65q24-12 46 0 16 14 11 33-9 14-34 13-24 1-33-13-6-18 10-33Z" fill="#f0ac5b" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M50 69q13-9 29 0 12 15 6 28-10 14-33 5-13-11-2-33Z" fill="#f6dda4" />
+    <path d="M49 81q15-3 32 0m-34 9q16-2 36 0m-29 9h24" fill="none" stroke="#d7a964" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="patas">
+    <path d="M35 94q-9 7-3 16h20l7-8m34-8q9 7 3 16H76l-7-8" fill="#e7a55f" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="bracos">
+    <path d="M40 71 26 77q-5 9 7 12l10-7m45-11 14 6q5 9-7 12l-10-7" fill="#edb469" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="cabeca">
+    <path d="M36 49q-1-22 25-24 23-3 30 13 12 13 0 24-13 11-34 9-23-4-21-22Z" fill="#f3b96c" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="rosto">
+    <circle cx="52" cy="49" r="3.2" fill="#20283d" />
+    <circle cx="77" cy="49" r="3.2" fill="#20283d" />
+    <circle cx="51.3" cy="48.2" r="1" fill="#fff1dd" />
+    <circle cx="76.3" cy="48.2" r="1" fill="#fff1dd" />
+    <path d="M58 56q9-5 16 0l-3 7H58Z" fill="#f9d28d" />
+    <path d="M56 61q9 6 17 1" fill="none" stroke="#925c48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="expressao-ataque" visibility="hidden">
+      <path d="M46 45l10 2m16 0 11-3" fill="none" stroke="#6d4646" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="marcas-caracteristicas">
+    <path d="M51 91q14 5 27 0" fill="none" stroke="#d0a66b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
 </svg>

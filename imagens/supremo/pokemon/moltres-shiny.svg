@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><g id="sombra"><ellipse cx="64" cy="115" rx="29" ry="5" fill="#20223470" stroke="none" stroke-width="2"/></g><g id="apendices"><path d="M62 83Q24 90 14 113Q40 105 60 109L74 94Z" fill="#f68845" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M58 63Q24 32 10 25L15 39 5 46 18 54 15 64 38 78Z" fill="#ed8caa" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(128 0) scale(-1 1)"><path d="M58 63Q24 32 10 25L15 39 5 46 18 54 15 64 38 78Z" fill="#ed8caa" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></g></g><g id="corpo"><path d="M46 67Q48 44 65 40Q86 45 86 68Q83 94 64 98Q43 95 46 67Z" fill="#ed8caa" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="65" cy="79" rx="14" ry="15" fill="#f68845" stroke="none" stroke-width="2"/></g><g id="detalhes"></g><g id="rosto"><path d="M60 44 55 26 66 32 73 23 76 39 94 51 76 56Z" fill="#ffe7a3" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="71" cy="45" rx="2.6" ry="3" fill="#23243a" stroke="none" stroke-width="2"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g id="sombra">
+    <ellipse cx="64" cy="115" rx="29" ry="5" fill="#20223470" stroke="none" stroke-width="2" />
+  </g>
+  <g id="apendices">
+    <path d="M62 83Q24 90 14 113Q40 105 60 109L74 94Z" fill="#f68845" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M58 63Q24 32 10 25L15 39 5 46 18 54 15 64 38 78Z" fill="#ed8caa" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    <g transform="translate(128 0) scale(-1 1)">
+      <path d="M58 63Q24 32 10 25L15 39 5 46 18 54 15 64 38 78Z" fill="#ed8caa" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+  </g>
+  <g id="corpo">
+    <path d="M46 67Q48 44 65 40Q86 45 86 68Q83 94 64 98Q43 95 46 67Z" fill="#ed8caa" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse cx="65" cy="79" rx="14" ry="15" fill="#f68845" stroke="none" stroke-width="2" />
+  </g>
+  <g id="detalhes">
+    <path d="M16 48l14 10-3 7 18 7m67-24L98 58l3 7-18 7" fill="none" stroke="#fcd371" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="rosto">
+    <path d="M49 49Q45 40 53 30Q51 37 59 36Q59 24 72 14Q68 26 78 29Q85 34 82 45L94 49 83 55Q68 63 49 49Z" fill="#ffac8e" stroke="#292840" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse cx="71" cy="45" rx="2.6" ry="3" fill="#23243a" stroke="none" stroke-width="2" />
+    <path d="M61 48q-4-9 5-15 0 7 5 9 8 1 6 7z" fill="#ffe7a3" stroke="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>
