@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Snorlax">
+  <g id="sombra"><ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b"/></g>
+  <g id="orelhas"><path d="M42 48 38 21 54 31 62 42 69 42 77 27 92 21 89 53Z" fill="#305b69" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="bracos"><path d="M39 61Q18 63 13 85q-3 14 13 16l14-13m50-27q21 2 26 24 3 14-13 16L89 88" fill="#396b77" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="corpo"><path d="M37 52q23-13 54 0 22 16 18 39-5 20-45 20-39 0-44-20-4-23 17-39Z" fill="#396774" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 68q5-12 18-13h17q18 0 23 16 10 12 1 26-13 10-33 10-25 0-34-13-8-14 8-26Z" fill="#f0ddb0" stroke="#20283d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="cabeca"><path d="M36 45q3-18 28-19 24 1 29 19-1 21-29 22-28-1-28-22Z" fill="#3f7280" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M41 44q3-7 14-8l9 4 9-4q10 1 14 8-2 16-23 17-21-1-23-17Z" fill="#efe0b8"/></g>
+  <g id="rosto"><path d="M48 48q5 3 10 0m12 0q5 3 10 0m-22 6q6 3 12 0" fill="none" stroke="#20283d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M55 55l4 6 3-6m4 0 4 6 3-7Z" fill="#fffaf0"/></g>
+  <g id="patas"><path d="M36 93Q22 92 20 104q3 11 21 8 14-2 14-9Zm55 0q15-1 17 11-4 11-21 8-14-2-14-9Z" fill="#e5cea2" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 100l1-7 6 6m5-1 3-6 4 7m41-1 3-6 4 7m6 0 5-6 3 7Z" fill="#fff0d7"/></g>
+</svg>

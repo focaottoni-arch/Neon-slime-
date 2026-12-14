@@ -1,0 +1,408 @@
+{
+  "luck": {
+    "path": "imagens/build35/luck.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "damage": {
+    "path": "imagens/build35/damage.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "speed": {
+    "path": "imagens/build35/speed.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "range": {
+    "path": "imagens/build35/range.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "area": {
+    "path": "imagens/build35/area.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "hp": {
+    "path": "imagens/build35/hp.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "regen": {
+    "path": "imagens/build35/regen.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "defense": {
+    "path": "imagens/build35/defense.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "leech": {
+    "path": "imagens/build35/leech.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "move": {
+    "path": "imagens/build35/move.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "magnet": {
+    "path": "imagens/build35/magnet.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "xp": {
+    "path": "imagens/build35/xp.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "cooldown": {
+    "path": "imagens/build35/cooldown.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "critical": {
+    "path": "imagens/build35/critical.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "duration": {
+    "path": "imagens/build35/duration.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "repeat": {
+    "path": "imagens/build35/repeat.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "killheal": {
+    "path": "imagens/build35/killheal.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "evolution": {
+    "path": "imagens/build35/evolution.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "summon": {
+    "path": "imagens/build35/summon.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "control": {
+    "path": "imagens/build35/control.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "projectile": {
+    "path": "imagens/build35/projectile.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "transform": {
+    "path": "imagens/build35/transform.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "special": {
+    "path": "imagens/build35/special.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "conditional": {
+    "path": "imagens/build35/conditional.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "elemental": {
+    "path": "imagens/build35/elemental.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "synergy": {
+    "path": "imagens/build35/synergy.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "tipagem"
+  },
+  "info": {
+    "path": "imagens/build35/info.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "controle"
+  },
+  "search": {
+    "path": "imagens/build35/search.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "controle"
+  },
+  "close": {
+    "path": "imagens/build35/close.svg",
+    "viewBox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      32
+    ],
+    "role": "controle"
+  }
+}

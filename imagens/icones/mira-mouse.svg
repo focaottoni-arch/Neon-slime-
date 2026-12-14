@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25">
+  <path id="crosshair" d="M12.5 3.5v5m0 8v5m-9-9h5m8 0h5" fill="none" stroke-linecap="round"/>
+  <use href="#crosshair" stroke="#101622" stroke-width="4"/>
+  <use href="#crosshair" stroke="#edffeb" stroke-width="2"/>
+  <circle cx="12.5" cy="12.5" r="1.6" fill="#a4ff7b" stroke="#101622"/>
+</svg>

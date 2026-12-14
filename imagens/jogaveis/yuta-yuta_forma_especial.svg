@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Manifestação de Rika">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#daacf218"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#daacf2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M36 50 17 63 18 102 44 93 64 111 84 93 110 102 111 63 92 50Z" fill="#6d537b" stroke="#d9a1f5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#24324b" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#f2f0fa" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#637ba8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M47 78 64 90 81 78" fill="none" stroke="#9d6bb6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#f1c2a6" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M37 59C31 45 35 30 48 25 58 18 77 19 90 31 97 38 96 51 90 60L83 46 78 56 70 45 64 55 58 47 52 56 46 47 42 62Z" fill="#1b2438" stroke="#192031" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#192031"/><circle cx="75" cy="56" r="3" fill="#192031"/><path d="M50 50l7 1m14 0 7-1" fill="none" stroke="#192031" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"><path d="M22 88 9 61" fill="none" stroke="#c5e9ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M17 83 25 79" fill="none" stroke="#7b5679" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#f1c2a6"/><circle cx="94" cy="86" r="8.3" fill="#f1c2a6"/></g>
+</svg>

@@ -1,0 +1,4322 @@
+[
+  {
+    "path": "imagens/combat36/gojo_a1/preparacao.svg",
+    "attack": "gojo_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spatial",
+    "concept": "Punho: dobras espaciais"
+  },
+  {
+    "path": "imagens/combat36/gojo_a1/ativo.svg",
+    "attack": "gojo_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spatial",
+    "concept": "Punho: dobras espaciais"
+  },
+  {
+    "path": "imagens/combat36/gojo_a1/trajetoria.svg",
+    "attack": "gojo_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spatial",
+    "concept": "Punho: dobras espaciais"
+  },
+  {
+    "path": "imagens/combat36/gojo_a1/impacto.svg",
+    "attack": "gojo_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spatial",
+    "concept": "Punho: dobras espaciais"
+  },
+  {
+    "path": "imagens/combat36/gojo_a1/dissipacao.svg",
+    "attack": "gojo_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spatial",
+    "concept": "Punho: dobras espaciais"
+  },
+  {
+    "path": "imagens/combat36/gojo_a2/preparacao.svg",
+    "attack": "gojo_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "vortex",
+    "concept": "Azul: espiral convergente"
+  },
+  {
+    "path": "imagens/combat36/gojo_a2/ativo.svg",
+    "attack": "gojo_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "vortex",
+    "concept": "Azul: espiral convergente"
+  },
+  {
+    "path": "imagens/combat36/gojo_a2/trajetoria.svg",
+    "attack": "gojo_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "vortex",
+    "concept": "Azul: espiral convergente"
+  },
+  {
+    "path": "imagens/combat36/gojo_a2/impacto.svg",
+    "attack": "gojo_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "vortex",
+    "concept": "Azul: espiral convergente"
+  },
+  {
+    "path": "imagens/combat36/gojo_a2/dissipacao.svg",
+    "attack": "gojo_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "vortex",
+    "concept": "Azul: espiral convergente"
+  },
+  {
+    "path": "imagens/combat36/gojo_a3/preparacao.svg",
+    "attack": "gojo_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "repel",
+    "concept": "Vermelho: orbe de repulsão"
+  },
+  {
+    "path": "imagens/combat36/gojo_a3/ativo.svg",
+    "attack": "gojo_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "repel",
+    "concept": "Vermelho: orbe de repulsão"
+  },
+  {
+    "path": "imagens/combat36/gojo_a3/trajetoria.svg",
+    "attack": "gojo_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "repel",
+    "concept": "Vermelho: orbe de repulsão"
+  },
+  {
+    "path": "imagens/combat36/gojo_a3/impacto.svg",
+    "attack": "gojo_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "repel",
+    "concept": "Vermelho: orbe de repulsão"
+  },
+  {
+    "path": "imagens/combat36/gojo_a3/dissipacao.svg",
+    "attack": "gojo_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "repel",
+    "concept": "Vermelho: orbe de repulsão"
+  },
+  {
+    "path": "imagens/combat36/yuta_a1/preparacao.svg",
+    "attack": "yuta_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "slash",
+    "concept": "Corte com trilha dupla"
+  },
+  {
+    "path": "imagens/combat36/yuta_a1/ativo.svg",
+    "attack": "yuta_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "slash",
+    "concept": "Corte com trilha dupla"
+  },
+  {
+    "path": "imagens/combat36/yuta_a1/trajetoria.svg",
+    "attack": "yuta_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "slash",
+    "concept": "Corte com trilha dupla"
+  },
+  {
+    "path": "imagens/combat36/yuta_a1/impacto.svg",
+    "attack": "yuta_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "slash",
+    "concept": "Corte com trilha dupla"
+  },
+  {
+    "path": "imagens/combat36/yuta_a1/dissipacao.svg",
+    "attack": "yuta_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "slash",
+    "concept": "Corte com trilha dupla"
+  },
+  {
+    "path": "imagens/combat36/yuta_a2/preparacao.svg",
+    "attack": "yuta_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spirit",
+    "concept": "Rika: aparição espectral"
+  },
+  {
+    "path": "imagens/combat36/yuta_a2/ativo.svg",
+    "attack": "yuta_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spirit",
+    "concept": "Rika: aparição espectral"
+  },
+  {
+    "path": "imagens/combat36/yuta_a2/trajetoria.svg",
+    "attack": "yuta_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spirit",
+    "concept": "Rika: aparição espectral"
+  },
+  {
+    "path": "imagens/combat36/yuta_a2/impacto.svg",
+    "attack": "yuta_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spirit",
+    "concept": "Rika: aparição espectral"
+  },
+  {
+    "path": "imagens/combat36/yuta_a2/dissipacao.svg",
+    "attack": "yuta_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spirit",
+    "concept": "Rika: aparição espectral"
+  },
+  {
+    "path": "imagens/combat36/yuta_a3/preparacao.svg",
+    "attack": "yuta_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "voice",
+    "concept": "Fala: ondas vocais"
+  },
+  {
+    "path": "imagens/combat36/yuta_a3/ativo.svg",
+    "attack": "yuta_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "voice",
+    "concept": "Fala: ondas vocais"
+  },
+  {
+    "path": "imagens/combat36/yuta_a3/trajetoria.svg",
+    "attack": "yuta_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "voice",
+    "concept": "Fala: ondas vocais"
+  },
+  {
+    "path": "imagens/combat36/yuta_a3/impacto.svg",
+    "attack": "yuta_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "voice",
+    "concept": "Fala: ondas vocais"
+  },
+  {
+    "path": "imagens/combat36/yuta_a3/dissipacao.svg",
+    "attack": "yuta_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "voice",
+    "concept": "Fala: ondas vocais"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a1/preparacao.svg",
+    "attack": "mahoraga_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blade",
+    "concept": "Arco de lâmina clara"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a1/ativo.svg",
+    "attack": "mahoraga_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blade",
+    "concept": "Arco de lâmina clara"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a1/trajetoria.svg",
+    "attack": "mahoraga_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blade",
+    "concept": "Arco de lâmina clara"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a1/impacto.svg",
+    "attack": "mahoraga_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blade",
+    "concept": "Arco de lâmina clara"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a1/dissipacao.svg",
+    "attack": "mahoraga_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blade",
+    "concept": "Arco de lâmina clara"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a2/preparacao.svg",
+    "attack": "mahoraga_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wheel",
+    "concept": "Roda de oito raios"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a2/ativo.svg",
+    "attack": "mahoraga_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wheel",
+    "concept": "Roda de oito raios"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a2/trajetoria.svg",
+    "attack": "mahoraga_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wheel",
+    "concept": "Roda de oito raios"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a2/impacto.svg",
+    "attack": "mahoraga_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wheel",
+    "concept": "Roda de oito raios"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a2/dissipacao.svg",
+    "attack": "mahoraga_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wheel",
+    "concept": "Roda de oito raios"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a3/preparacao.svg",
+    "attack": "mahoraga_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "ripple",
+    "concept": "Onda adaptativa segmentada"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a3/ativo.svg",
+    "attack": "mahoraga_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "ripple",
+    "concept": "Onda adaptativa segmentada"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a3/trajetoria.svg",
+    "attack": "mahoraga_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "ripple",
+    "concept": "Onda adaptativa segmentada"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a3/impacto.svg",
+    "attack": "mahoraga_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "ripple",
+    "concept": "Onda adaptativa segmentada"
+  },
+  {
+    "path": "imagens/combat36/mahoraga_a3/dissipacao.svg",
+    "attack": "mahoraga_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "ripple",
+    "concept": "Onda adaptativa segmentada"
+  },
+  {
+    "path": "imagens/combat36/finn_a1/preparacao.svg",
+    "attack": "finn_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sword",
+    "concept": "Golpe aventureiro"
+  },
+  {
+    "path": "imagens/combat36/finn_a1/ativo.svg",
+    "attack": "finn_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sword",
+    "concept": "Golpe aventureiro"
+  },
+  {
+    "path": "imagens/combat36/finn_a1/trajetoria.svg",
+    "attack": "finn_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sword",
+    "concept": "Golpe aventureiro"
+  },
+  {
+    "path": "imagens/combat36/finn_a1/impacto.svg",
+    "attack": "finn_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sword",
+    "concept": "Golpe aventureiro"
+  },
+  {
+    "path": "imagens/combat36/finn_a1/dissipacao.svg",
+    "attack": "finn_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sword",
+    "concept": "Golpe aventureiro"
+  },
+  {
+    "path": "imagens/combat36/finn_a2/preparacao.svg",
+    "attack": "finn_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spin",
+    "concept": "Giro de espada"
+  },
+  {
+    "path": "imagens/combat36/finn_a2/ativo.svg",
+    "attack": "finn_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spin",
+    "concept": "Giro de espada"
+  },
+  {
+    "path": "imagens/combat36/finn_a2/trajetoria.svg",
+    "attack": "finn_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spin",
+    "concept": "Giro de espada"
+  },
+  {
+    "path": "imagens/combat36/finn_a2/impacto.svg",
+    "attack": "finn_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spin",
+    "concept": "Giro de espada"
+  },
+  {
+    "path": "imagens/combat36/finn_a2/dissipacao.svg",
+    "attack": "finn_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "spin",
+    "concept": "Giro de espada"
+  },
+  {
+    "path": "imagens/combat36/finn_a3/preparacao.svg",
+    "attack": "finn_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "grass",
+    "concept": "Ramos e folhas"
+  },
+  {
+    "path": "imagens/combat36/finn_a3/ativo.svg",
+    "attack": "finn_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "grass",
+    "concept": "Ramos e folhas"
+  },
+  {
+    "path": "imagens/combat36/finn_a3/trajetoria.svg",
+    "attack": "finn_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "grass",
+    "concept": "Ramos e folhas"
+  },
+  {
+    "path": "imagens/combat36/finn_a3/impacto.svg",
+    "attack": "finn_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "grass",
+    "concept": "Ramos e folhas"
+  },
+  {
+    "path": "imagens/combat36/finn_a3/dissipacao.svg",
+    "attack": "finn_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "grass",
+    "concept": "Ramos e folhas"
+  },
+  {
+    "path": "imagens/combat36/jake_a1/preparacao.svg",
+    "attack": "jake_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fist",
+    "concept": "Braço elástico"
+  },
+  {
+    "path": "imagens/combat36/jake_a1/ativo.svg",
+    "attack": "jake_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fist",
+    "concept": "Braço elástico"
+  },
+  {
+    "path": "imagens/combat36/jake_a1/trajetoria.svg",
+    "attack": "jake_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fist",
+    "concept": "Braço elástico"
+  },
+  {
+    "path": "imagens/combat36/jake_a1/impacto.svg",
+    "attack": "jake_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fist",
+    "concept": "Braço elástico"
+  },
+  {
+    "path": "imagens/combat36/jake_a1/dissipacao.svg",
+    "attack": "jake_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fist",
+    "concept": "Braço elástico"
+  },
+  {
+    "path": "imagens/combat36/jake_a2/preparacao.svg",
+    "attack": "jake_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "giant",
+    "concept": "Expansão corporal"
+  },
+  {
+    "path": "imagens/combat36/jake_a2/ativo.svg",
+    "attack": "jake_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "giant",
+    "concept": "Expansão corporal"
+  },
+  {
+    "path": "imagens/combat36/jake_a2/trajetoria.svg",
+    "attack": "jake_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "giant",
+    "concept": "Expansão corporal"
+  },
+  {
+    "path": "imagens/combat36/jake_a2/impacto.svg",
+    "attack": "jake_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "giant",
+    "concept": "Expansão corporal"
+  },
+  {
+    "path": "imagens/combat36/jake_a2/dissipacao.svg",
+    "attack": "jake_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "giant",
+    "concept": "Expansão corporal"
+  },
+  {
+    "path": "imagens/combat36/jake_a3/preparacao.svg",
+    "attack": "jake_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "elastic",
+    "concept": "Estilingue em extensão"
+  },
+  {
+    "path": "imagens/combat36/jake_a3/ativo.svg",
+    "attack": "jake_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "elastic",
+    "concept": "Estilingue em extensão"
+  },
+  {
+    "path": "imagens/combat36/jake_a3/trajetoria.svg",
+    "attack": "jake_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "elastic",
+    "concept": "Estilingue em extensão"
+  },
+  {
+    "path": "imagens/combat36/jake_a3/impacto.svg",
+    "attack": "jake_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "elastic",
+    "concept": "Estilingue em extensão"
+  },
+  {
+    "path": "imagens/combat36/jake_a3/dissipacao.svg",
+    "attack": "jake_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "elastic",
+    "concept": "Estilingue em extensão"
+  },
+  {
+    "path": "imagens/combat36/marceline_a1/preparacao.svg",
+    "attack": "marceline_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "music",
+    "concept": "Acorde do baixo"
+  },
+  {
+    "path": "imagens/combat36/marceline_a1/ativo.svg",
+    "attack": "marceline_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "music",
+    "concept": "Acorde do baixo"
+  },
+  {
+    "path": "imagens/combat36/marceline_a1/trajetoria.svg",
+    "attack": "marceline_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "music",
+    "concept": "Acorde do baixo"
+  },
+  {
+    "path": "imagens/combat36/marceline_a1/impacto.svg",
+    "attack": "marceline_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "music",
+    "concept": "Acorde do baixo"
+  },
+  {
+    "path": "imagens/combat36/marceline_a1/dissipacao.svg",
+    "attack": "marceline_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "music",
+    "concept": "Acorde do baixo"
+  },
+  {
+    "path": "imagens/combat36/marceline_a2/preparacao.svg",
+    "attack": "marceline_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "resonance",
+    "concept": "Ressonância em três camadas"
+  },
+  {
+    "path": "imagens/combat36/marceline_a2/ativo.svg",
+    "attack": "marceline_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "resonance",
+    "concept": "Ressonância em três camadas"
+  },
+  {
+    "path": "imagens/combat36/marceline_a2/trajetoria.svg",
+    "attack": "marceline_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "resonance",
+    "concept": "Ressonância em três camadas"
+  },
+  {
+    "path": "imagens/combat36/marceline_a2/impacto.svg",
+    "attack": "marceline_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "resonance",
+    "concept": "Ressonância em três camadas"
+  },
+  {
+    "path": "imagens/combat36/marceline_a2/dissipacao.svg",
+    "attack": "marceline_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "resonance",
+    "concept": "Ressonância em três camadas"
+  },
+  {
+    "path": "imagens/combat36/marceline_a3/preparacao.svg",
+    "attack": "marceline_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "note",
+    "concept": "Nota de energia"
+  },
+  {
+    "path": "imagens/combat36/marceline_a3/ativo.svg",
+    "attack": "marceline_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "note",
+    "concept": "Nota de energia"
+  },
+  {
+    "path": "imagens/combat36/marceline_a3/trajetoria.svg",
+    "attack": "marceline_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "note",
+    "concept": "Nota de energia"
+  },
+  {
+    "path": "imagens/combat36/marceline_a3/impacto.svg",
+    "attack": "marceline_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "note",
+    "concept": "Nota de energia"
+  },
+  {
+    "path": "imagens/combat36/marceline_a3/dissipacao.svg",
+    "attack": "marceline_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "note",
+    "concept": "Nota de energia"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a1/preparacao.svg",
+    "attack": "vegeta_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "combo",
+    "concept": "Duas ondas de Ki"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a1/ativo.svg",
+    "attack": "vegeta_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "combo",
+    "concept": "Duas ondas de Ki"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a1/trajetoria.svg",
+    "attack": "vegeta_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "combo",
+    "concept": "Duas ondas de Ki"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a1/impacto.svg",
+    "attack": "vegeta_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "combo",
+    "concept": "Duas ondas de Ki"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a1/dissipacao.svg",
+    "attack": "vegeta_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "combo",
+    "concept": "Duas ondas de Ki"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a2/preparacao.svg",
+    "attack": "vegeta_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "burst",
+    "concept": "Big Bang: núcleo e expansão"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a2/ativo.svg",
+    "attack": "vegeta_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "burst",
+    "concept": "Big Bang: núcleo e expansão"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a2/trajetoria.svg",
+    "attack": "vegeta_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "burst",
+    "concept": "Big Bang: núcleo e expansão"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a2/impacto.svg",
+    "attack": "vegeta_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "burst",
+    "concept": "Big Bang: núcleo e expansão"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a2/dissipacao.svg",
+    "attack": "vegeta_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "burst",
+    "concept": "Big Bang: núcleo e expansão"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a3/preparacao.svg",
+    "attack": "vegeta_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "beam",
+    "concept": "Galick Gun: feixe violeta"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a3/ativo.svg",
+    "attack": "vegeta_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "beam",
+    "concept": "Galick Gun: feixe violeta"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a3/trajetoria.svg",
+    "attack": "vegeta_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "beam",
+    "concept": "Galick Gun: feixe violeta"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a3/impacto.svg",
+    "attack": "vegeta_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "beam",
+    "concept": "Galick Gun: feixe violeta"
+  },
+  {
+    "path": "imagens/combat36/vegeta_a3/dissipacao.svg",
+    "attack": "vegeta_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "beam",
+    "concept": "Galick Gun: feixe violeta"
+  },
+  {
+    "path": "imagens/combat36/broly_a1/preparacao.svg",
+    "attack": "broly_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rage",
+    "concept": "Fúria de Ki"
+  },
+  {
+    "path": "imagens/combat36/broly_a1/ativo.svg",
+    "attack": "broly_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rage",
+    "concept": "Fúria de Ki"
+  },
+  {
+    "path": "imagens/combat36/broly_a1/trajetoria.svg",
+    "attack": "broly_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rage",
+    "concept": "Fúria de Ki"
+  },
+  {
+    "path": "imagens/combat36/broly_a1/impacto.svg",
+    "attack": "broly_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rage",
+    "concept": "Fúria de Ki"
+  },
+  {
+    "path": "imagens/combat36/broly_a1/dissipacao.svg",
+    "attack": "broly_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rage",
+    "concept": "Fúria de Ki"
+  },
+  {
+    "path": "imagens/combat36/broly_a2/preparacao.svg",
+    "attack": "broly_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "flare",
+    "concept": "Ikari: expansão irregular"
+  },
+  {
+    "path": "imagens/combat36/broly_a2/ativo.svg",
+    "attack": "broly_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "flare",
+    "concept": "Ikari: expansão irregular"
+  },
+  {
+    "path": "imagens/combat36/broly_a2/trajetoria.svg",
+    "attack": "broly_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "flare",
+    "concept": "Ikari: expansão irregular"
+  },
+  {
+    "path": "imagens/combat36/broly_a2/impacto.svg",
+    "attack": "broly_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "flare",
+    "concept": "Ikari: expansão irregular"
+  },
+  {
+    "path": "imagens/combat36/broly_a2/dissipacao.svg",
+    "attack": "broly_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "flare",
+    "concept": "Ikari: expansão irregular"
+  },
+  {
+    "path": "imagens/combat36/broly_a3/preparacao.svg",
+    "attack": "broly_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "orb",
+    "concept": "Esfera verde com cauda"
+  },
+  {
+    "path": "imagens/combat36/broly_a3/ativo.svg",
+    "attack": "broly_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "orb",
+    "concept": "Esfera verde com cauda"
+  },
+  {
+    "path": "imagens/combat36/broly_a3/trajetoria.svg",
+    "attack": "broly_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "orb",
+    "concept": "Esfera verde com cauda"
+  },
+  {
+    "path": "imagens/combat36/broly_a3/impacto.svg",
+    "attack": "broly_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "orb",
+    "concept": "Esfera verde com cauda"
+  },
+  {
+    "path": "imagens/combat36/broly_a3/dissipacao.svg",
+    "attack": "broly_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "orb",
+    "concept": "Esfera verde com cauda"
+  },
+  {
+    "path": "imagens/combat36/bills_a1/preparacao.svg",
+    "attack": "bills_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "touch",
+    "concept": "Toque destrutivo"
+  },
+  {
+    "path": "imagens/combat36/bills_a1/ativo.svg",
+    "attack": "bills_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "touch",
+    "concept": "Toque destrutivo"
+  },
+  {
+    "path": "imagens/combat36/bills_a1/trajetoria.svg",
+    "attack": "bills_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "touch",
+    "concept": "Toque destrutivo"
+  },
+  {
+    "path": "imagens/combat36/bills_a1/impacto.svg",
+    "attack": "bills_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "touch",
+    "concept": "Toque destrutivo"
+  },
+  {
+    "path": "imagens/combat36/bills_a1/dissipacao.svg",
+    "attack": "bills_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "touch",
+    "concept": "Toque destrutivo"
+  },
+  {
+    "path": "imagens/combat36/bills_a2/preparacao.svg",
+    "attack": "bills_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "implode",
+    "concept": "Implosão de energia"
+  },
+  {
+    "path": "imagens/combat36/bills_a2/ativo.svg",
+    "attack": "bills_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "implode",
+    "concept": "Implosão de energia"
+  },
+  {
+    "path": "imagens/combat36/bills_a2/trajetoria.svg",
+    "attack": "bills_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "implode",
+    "concept": "Implosão de energia"
+  },
+  {
+    "path": "imagens/combat36/bills_a2/impacto.svg",
+    "attack": "bills_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "implode",
+    "concept": "Implosão de energia"
+  },
+  {
+    "path": "imagens/combat36/bills_a2/dissipacao.svg",
+    "attack": "bills_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "implode",
+    "concept": "Implosão de energia"
+  },
+  {
+    "path": "imagens/combat36/bills_a3/preparacao.svg",
+    "attack": "bills_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "erase",
+    "concept": "Hakai: fragmentação"
+  },
+  {
+    "path": "imagens/combat36/bills_a3/ativo.svg",
+    "attack": "bills_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "erase",
+    "concept": "Hakai: fragmentação"
+  },
+  {
+    "path": "imagens/combat36/bills_a3/trajetoria.svg",
+    "attack": "bills_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "erase",
+    "concept": "Hakai: fragmentação"
+  },
+  {
+    "path": "imagens/combat36/bills_a3/impacto.svg",
+    "attack": "bills_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "erase",
+    "concept": "Hakai: fragmentação"
+  },
+  {
+    "path": "imagens/combat36/bills_a3/dissipacao.svg",
+    "attack": "bills_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "erase",
+    "concept": "Hakai: fragmentação"
+  },
+  {
+    "path": "imagens/combat36/naruto_a1/preparacao.svg",
+    "attack": "naruto_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rasengan",
+    "concept": "Rasengan: núcleo giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a1/ativo.svg",
+    "attack": "naruto_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rasengan",
+    "concept": "Rasengan: núcleo giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a1/trajetoria.svg",
+    "attack": "naruto_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rasengan",
+    "concept": "Rasengan: núcleo giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a1/impacto.svg",
+    "attack": "naruto_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rasengan",
+    "concept": "Rasengan: núcleo giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a1/dissipacao.svg",
+    "attack": "naruto_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rasengan",
+    "concept": "Rasengan: núcleo giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a2/preparacao.svg",
+    "attack": "naruto_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "clones",
+    "concept": "Três silhuetas de clones"
+  },
+  {
+    "path": "imagens/combat36/naruto_a2/ativo.svg",
+    "attack": "naruto_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "clones",
+    "concept": "Três silhuetas de clones"
+  },
+  {
+    "path": "imagens/combat36/naruto_a2/trajetoria.svg",
+    "attack": "naruto_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "clones",
+    "concept": "Três silhuetas de clones"
+  },
+  {
+    "path": "imagens/combat36/naruto_a2/impacto.svg",
+    "attack": "naruto_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "clones",
+    "concept": "Três silhuetas de clones"
+  },
+  {
+    "path": "imagens/combat36/naruto_a2/dissipacao.svg",
+    "attack": "naruto_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "clones",
+    "concept": "Três silhuetas de clones"
+  },
+  {
+    "path": "imagens/combat36/naruto_a3/preparacao.svg",
+    "attack": "naruto_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shuriken",
+    "concept": "Rasenshuriken giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a3/ativo.svg",
+    "attack": "naruto_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shuriken",
+    "concept": "Rasenshuriken giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a3/trajetoria.svg",
+    "attack": "naruto_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shuriken",
+    "concept": "Rasenshuriken giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a3/impacto.svg",
+    "attack": "naruto_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shuriken",
+    "concept": "Rasenshuriken giratório"
+  },
+  {
+    "path": "imagens/combat36/naruto_a3/dissipacao.svg",
+    "attack": "naruto_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shuriken",
+    "concept": "Rasenshuriken giratório"
+  },
+  {
+    "path": "imagens/combat36/madara_a1/preparacao.svg",
+    "attack": "madara_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "susanoo",
+    "concept": "Braço espectral Susanoo"
+  },
+  {
+    "path": "imagens/combat36/madara_a1/ativo.svg",
+    "attack": "madara_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "susanoo",
+    "concept": "Braço espectral Susanoo"
+  },
+  {
+    "path": "imagens/combat36/madara_a1/trajetoria.svg",
+    "attack": "madara_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "susanoo",
+    "concept": "Braço espectral Susanoo"
+  },
+  {
+    "path": "imagens/combat36/madara_a1/impacto.svg",
+    "attack": "madara_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "susanoo",
+    "concept": "Braço espectral Susanoo"
+  },
+  {
+    "path": "imagens/combat36/madara_a1/dissipacao.svg",
+    "attack": "madara_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "susanoo",
+    "concept": "Braço espectral Susanoo"
+  },
+  {
+    "path": "imagens/combat36/madara_a2/preparacao.svg",
+    "attack": "madara_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fire",
+    "concept": "Cortina de fogo multicamada"
+  },
+  {
+    "path": "imagens/combat36/madara_a2/ativo.svg",
+    "attack": "madara_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fire",
+    "concept": "Cortina de fogo multicamada"
+  },
+  {
+    "path": "imagens/combat36/madara_a2/trajetoria.svg",
+    "attack": "madara_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fire",
+    "concept": "Cortina de fogo multicamada"
+  },
+  {
+    "path": "imagens/combat36/madara_a2/impacto.svg",
+    "attack": "madara_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fire",
+    "concept": "Cortina de fogo multicamada"
+  },
+  {
+    "path": "imagens/combat36/madara_a2/dissipacao.svg",
+    "attack": "madara_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fire",
+    "concept": "Cortina de fogo multicamada"
+  },
+  {
+    "path": "imagens/combat36/madara_a3/preparacao.svg",
+    "attack": "madara_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "magatama",
+    "concept": "Três tomoe em rotação"
+  },
+  {
+    "path": "imagens/combat36/madara_a3/ativo.svg",
+    "attack": "madara_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "magatama",
+    "concept": "Três tomoe em rotação"
+  },
+  {
+    "path": "imagens/combat36/madara_a3/trajetoria.svg",
+    "attack": "madara_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "magatama",
+    "concept": "Três tomoe em rotação"
+  },
+  {
+    "path": "imagens/combat36/madara_a3/impacto.svg",
+    "attack": "madara_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "magatama",
+    "concept": "Três tomoe em rotação"
+  },
+  {
+    "path": "imagens/combat36/madara_a3/dissipacao.svg",
+    "attack": "madara_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "magatama",
+    "concept": "Três tomoe em rotação"
+  },
+  {
+    "path": "imagens/combat36/obito_a1/preparacao.svg",
+    "attack": "obito_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "distort",
+    "concept": "Dobra de espaço"
+  },
+  {
+    "path": "imagens/combat36/obito_a1/ativo.svg",
+    "attack": "obito_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "distort",
+    "concept": "Dobra de espaço"
+  },
+  {
+    "path": "imagens/combat36/obito_a1/trajetoria.svg",
+    "attack": "obito_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "distort",
+    "concept": "Dobra de espaço"
+  },
+  {
+    "path": "imagens/combat36/obito_a1/impacto.svg",
+    "attack": "obito_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "distort",
+    "concept": "Dobra de espaço"
+  },
+  {
+    "path": "imagens/combat36/obito_a1/dissipacao.svg",
+    "attack": "obito_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "distort",
+    "concept": "Dobra de espaço"
+  },
+  {
+    "path": "imagens/combat36/obito_a2/preparacao.svg",
+    "attack": "obito_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kamui",
+    "concept": "Kamui: vórtice com vazio"
+  },
+  {
+    "path": "imagens/combat36/obito_a2/ativo.svg",
+    "attack": "obito_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kamui",
+    "concept": "Kamui: vórtice com vazio"
+  },
+  {
+    "path": "imagens/combat36/obito_a2/trajetoria.svg",
+    "attack": "obito_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kamui",
+    "concept": "Kamui: vórtice com vazio"
+  },
+  {
+    "path": "imagens/combat36/obito_a2/impacto.svg",
+    "attack": "obito_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kamui",
+    "concept": "Kamui: vórtice com vazio"
+  },
+  {
+    "path": "imagens/combat36/obito_a2/dissipacao.svg",
+    "attack": "obito_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kamui",
+    "concept": "Kamui: vórtice com vazio"
+  },
+  {
+    "path": "imagens/combat36/obito_a3/preparacao.svg",
+    "attack": "obito_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "firecoil",
+    "concept": "Katon em espiral"
+  },
+  {
+    "path": "imagens/combat36/obito_a3/ativo.svg",
+    "attack": "obito_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "firecoil",
+    "concept": "Katon em espiral"
+  },
+  {
+    "path": "imagens/combat36/obito_a3/trajetoria.svg",
+    "attack": "obito_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "firecoil",
+    "concept": "Katon em espiral"
+  },
+  {
+    "path": "imagens/combat36/obito_a3/impacto.svg",
+    "attack": "obito_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "firecoil",
+    "concept": "Katon em espiral"
+  },
+  {
+    "path": "imagens/combat36/obito_a3/dissipacao.svg",
+    "attack": "obito_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "firecoil",
+    "concept": "Katon em espiral"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a1/preparacao.svg",
+    "attack": "morty_maligno_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "device",
+    "concept": "Pulso do dispositivo"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a1/ativo.svg",
+    "attack": "morty_maligno_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "device",
+    "concept": "Pulso do dispositivo"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a1/trajetoria.svg",
+    "attack": "morty_maligno_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "device",
+    "concept": "Pulso do dispositivo"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a1/impacto.svg",
+    "attack": "morty_maligno_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "device",
+    "concept": "Pulso do dispositivo"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a1/dissipacao.svg",
+    "attack": "morty_maligno_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "device",
+    "concept": "Pulso do dispositivo"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a2/preparacao.svg",
+    "attack": "morty_maligno_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "portal",
+    "concept": "Portal dourado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a2/ativo.svg",
+    "attack": "morty_maligno_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "portal",
+    "concept": "Portal dourado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a2/trajetoria.svg",
+    "attack": "morty_maligno_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "portal",
+    "concept": "Portal dourado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a2/impacto.svg",
+    "attack": "morty_maligno_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "portal",
+    "concept": "Portal dourado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a2/dissipacao.svg",
+    "attack": "morty_maligno_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "portal",
+    "concept": "Portal dourado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a3/preparacao.svg",
+    "attack": "morty_maligno_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "dimension",
+    "concept": "Feixe dimensional segmentado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a3/ativo.svg",
+    "attack": "morty_maligno_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "dimension",
+    "concept": "Feixe dimensional segmentado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a3/trajetoria.svg",
+    "attack": "morty_maligno_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "dimension",
+    "concept": "Feixe dimensional segmentado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a3/impacto.svg",
+    "attack": "morty_maligno_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "dimension",
+    "concept": "Feixe dimensional segmentado"
+  },
+  {
+    "path": "imagens/combat36/morty_maligno_a3/dissipacao.svg",
+    "attack": "morty_maligno_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "dimension",
+    "concept": "Feixe dimensional segmentado"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a1/preparacao.svg",
+    "attack": "rick_prime_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "circuit",
+    "concept": "Pulso de circuito"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a1/ativo.svg",
+    "attack": "rick_prime_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "circuit",
+    "concept": "Pulso de circuito"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a1/trajetoria.svg",
+    "attack": "rick_prime_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "circuit",
+    "concept": "Pulso de circuito"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a1/impacto.svg",
+    "attack": "rick_prime_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "circuit",
+    "concept": "Pulso de circuito"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a1/dissipacao.svg",
+    "attack": "rick_prime_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "circuit",
+    "concept": "Pulso de circuito"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a2/preparacao.svg",
+    "attack": "rick_prime_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "drone",
+    "concept": "Drone com ondas de contenção"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a2/ativo.svg",
+    "attack": "rick_prime_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "drone",
+    "concept": "Drone com ondas de contenção"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a2/trajetoria.svg",
+    "attack": "rick_prime_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "drone",
+    "concept": "Drone com ondas de contenção"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a2/impacto.svg",
+    "attack": "rick_prime_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "drone",
+    "concept": "Drone com ondas de contenção"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a2/dissipacao.svg",
+    "attack": "rick_prime_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "drone",
+    "concept": "Drone com ondas de contenção"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a3/preparacao.svg",
+    "attack": "rick_prime_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "plasma",
+    "concept": "Plasma com filamentos"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a3/ativo.svg",
+    "attack": "rick_prime_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "plasma",
+    "concept": "Plasma com filamentos"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a3/trajetoria.svg",
+    "attack": "rick_prime_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "plasma",
+    "concept": "Plasma com filamentos"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a3/impacto.svg",
+    "attack": "rick_prime_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "plasma",
+    "concept": "Plasma com filamentos"
+  },
+  {
+    "path": "imagens/combat36/rick_prime_a3/dissipacao.svg",
+    "attack": "rick_prime_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "plasma",
+    "concept": "Plasma com filamentos"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a1/preparacao.svg",
+    "attack": "birdperson_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wing",
+    "concept": "Asa ascendente"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a1/ativo.svg",
+    "attack": "birdperson_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wing",
+    "concept": "Asa ascendente"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a1/trajetoria.svg",
+    "attack": "birdperson_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wing",
+    "concept": "Asa ascendente"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a1/impacto.svg",
+    "attack": "birdperson_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wing",
+    "concept": "Asa ascendente"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a1/dissipacao.svg",
+    "attack": "birdperson_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wing",
+    "concept": "Asa ascendente"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a2/preparacao.svg",
+    "attack": "birdperson_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathervortex",
+    "concept": "Turbilhão de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a2/ativo.svg",
+    "attack": "birdperson_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathervortex",
+    "concept": "Turbilhão de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a2/trajetoria.svg",
+    "attack": "birdperson_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathervortex",
+    "concept": "Turbilhão de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a2/impacto.svg",
+    "attack": "birdperson_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathervortex",
+    "concept": "Turbilhão de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a2/dissipacao.svg",
+    "attack": "birdperson_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathervortex",
+    "concept": "Turbilhão de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a3/preparacao.svg",
+    "attack": "birdperson_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathers",
+    "concept": "Rajada de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a3/ativo.svg",
+    "attack": "birdperson_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathers",
+    "concept": "Rajada de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a3/trajetoria.svg",
+    "attack": "birdperson_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathers",
+    "concept": "Rajada de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a3/impacto.svg",
+    "attack": "birdperson_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathers",
+    "concept": "Rajada de penas"
+  },
+  {
+    "path": "imagens/combat36/birdperson_a3/dissipacao.svg",
+    "attack": "birdperson_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "feathers",
+    "concept": "Rajada de penas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a1/preparacao.svg",
+    "attack": "zoro_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "triple",
+    "concept": "Oni Giri: três trilhas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a1/ativo.svg",
+    "attack": "zoro_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "triple",
+    "concept": "Oni Giri: três trilhas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a1/trajetoria.svg",
+    "attack": "zoro_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "triple",
+    "concept": "Oni Giri: três trilhas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a1/impacto.svg",
+    "attack": "zoro_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "triple",
+    "concept": "Oni Giri: três trilhas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a1/dissipacao.svg",
+    "attack": "zoro_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "triple",
+    "concept": "Oni Giri: três trilhas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a2/preparacao.svg",
+    "attack": "zoro_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tornado",
+    "concept": "Tatsumaki: espiral vertical"
+  },
+  {
+    "path": "imagens/combat36/zoro_a2/ativo.svg",
+    "attack": "zoro_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tornado",
+    "concept": "Tatsumaki: espiral vertical"
+  },
+  {
+    "path": "imagens/combat36/zoro_a2/trajetoria.svg",
+    "attack": "zoro_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tornado",
+    "concept": "Tatsumaki: espiral vertical"
+  },
+  {
+    "path": "imagens/combat36/zoro_a2/impacto.svg",
+    "attack": "zoro_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tornado",
+    "concept": "Tatsumaki: espiral vertical"
+  },
+  {
+    "path": "imagens/combat36/zoro_a2/dissipacao.svg",
+    "attack": "zoro_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tornado",
+    "concept": "Tatsumaki: espiral vertical"
+  },
+  {
+    "path": "imagens/combat36/zoro_a3/preparacao.svg",
+    "attack": "zoro_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wave108",
+    "concept": "Onda de três lâminas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a3/ativo.svg",
+    "attack": "zoro_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wave108",
+    "concept": "Onda de três lâminas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a3/trajetoria.svg",
+    "attack": "zoro_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wave108",
+    "concept": "Onda de três lâminas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a3/impacto.svg",
+    "attack": "zoro_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wave108",
+    "concept": "Onda de três lâminas"
+  },
+  {
+    "path": "imagens/combat36/zoro_a3/dissipacao.svg",
+    "attack": "zoro_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "wave108",
+    "concept": "Onda de três lâminas"
+  },
+  {
+    "path": "imagens/combat36/law_a1/preparacao.svg",
+    "attack": "law_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kikoku",
+    "concept": "Pulso Kikoku"
+  },
+  {
+    "path": "imagens/combat36/law_a1/ativo.svg",
+    "attack": "law_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kikoku",
+    "concept": "Pulso Kikoku"
+  },
+  {
+    "path": "imagens/combat36/law_a1/trajetoria.svg",
+    "attack": "law_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kikoku",
+    "concept": "Pulso Kikoku"
+  },
+  {
+    "path": "imagens/combat36/law_a1/impacto.svg",
+    "attack": "law_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kikoku",
+    "concept": "Pulso Kikoku"
+  },
+  {
+    "path": "imagens/combat36/law_a1/dissipacao.svg",
+    "attack": "law_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "kikoku",
+    "concept": "Pulso Kikoku"
+  },
+  {
+    "path": "imagens/combat36/law_a2/preparacao.svg",
+    "attack": "law_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "room",
+    "concept": "ROOM: campo transparente"
+  },
+  {
+    "path": "imagens/combat36/law_a2/ativo.svg",
+    "attack": "law_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "room",
+    "concept": "ROOM: campo transparente"
+  },
+  {
+    "path": "imagens/combat36/law_a2/trajetoria.svg",
+    "attack": "law_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "room",
+    "concept": "ROOM: campo transparente"
+  },
+  {
+    "path": "imagens/combat36/law_a2/impacto.svg",
+    "attack": "law_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "room",
+    "concept": "ROOM: campo transparente"
+  },
+  {
+    "path": "imagens/combat36/law_a2/dissipacao.svg",
+    "attack": "law_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "room",
+    "concept": "ROOM: campo transparente"
+  },
+  {
+    "path": "imagens/combat36/law_a3/preparacao.svg",
+    "attack": "law_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "injection",
+    "concept": "Estocada de energia"
+  },
+  {
+    "path": "imagens/combat36/law_a3/ativo.svg",
+    "attack": "law_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "injection",
+    "concept": "Estocada de energia"
+  },
+  {
+    "path": "imagens/combat36/law_a3/trajetoria.svg",
+    "attack": "law_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "injection",
+    "concept": "Estocada de energia"
+  },
+  {
+    "path": "imagens/combat36/law_a3/impacto.svg",
+    "attack": "law_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "injection",
+    "concept": "Estocada de energia"
+  },
+  {
+    "path": "imagens/combat36/law_a3/dissipacao.svg",
+    "attack": "law_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "injection",
+    "concept": "Estocada de energia"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a1/preparacao.svg",
+    "attack": "barba_negra_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "quake",
+    "concept": "Tremor com rachaduras"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a1/ativo.svg",
+    "attack": "barba_negra_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "quake",
+    "concept": "Tremor com rachaduras"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a1/trajetoria.svg",
+    "attack": "barba_negra_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "quake",
+    "concept": "Tremor com rachaduras"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a1/impacto.svg",
+    "attack": "barba_negra_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "quake",
+    "concept": "Tremor com rachaduras"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a1/dissipacao.svg",
+    "attack": "barba_negra_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "quake",
+    "concept": "Tremor com rachaduras"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a2/preparacao.svg",
+    "attack": "barba_negra_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blackhole",
+    "concept": "Black Hole: matéria em espiral"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a2/ativo.svg",
+    "attack": "barba_negra_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blackhole",
+    "concept": "Black Hole: matéria em espiral"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a2/trajetoria.svg",
+    "attack": "barba_negra_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blackhole",
+    "concept": "Black Hole: matéria em espiral"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a2/impacto.svg",
+    "attack": "barba_negra_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blackhole",
+    "concept": "Black Hole: matéria em espiral"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a2/dissipacao.svg",
+    "attack": "barba_negra_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "blackhole",
+    "concept": "Black Hole: matéria em espiral"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a3/preparacao.svg",
+    "attack": "barba_negra_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fault",
+    "concept": "Onda Gura: fraturas"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a3/ativo.svg",
+    "attack": "barba_negra_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fault",
+    "concept": "Onda Gura: fraturas"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a3/trajetoria.svg",
+    "attack": "barba_negra_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fault",
+    "concept": "Onda Gura: fraturas"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a3/impacto.svg",
+    "attack": "barba_negra_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fault",
+    "concept": "Onda Gura: fraturas"
+  },
+  {
+    "path": "imagens/combat36/barba_negra_a3/dissipacao.svg",
+    "attack": "barba_negra_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "fault",
+    "concept": "Onda Gura: fraturas"
+  },
+  {
+    "path": "imagens/combat36/gon_a1/preparacao.svg",
+    "attack": "gon_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rock",
+    "concept": "Pedra: punho de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a1/ativo.svg",
+    "attack": "gon_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rock",
+    "concept": "Pedra: punho de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a1/trajetoria.svg",
+    "attack": "gon_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rock",
+    "concept": "Pedra: punho de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a1/impacto.svg",
+    "attack": "gon_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rock",
+    "concept": "Pedra: punho de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a1/dissipacao.svg",
+    "attack": "gon_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "rock",
+    "concept": "Pedra: punho de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a2/preparacao.svg",
+    "attack": "gon_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "scissors",
+    "concept": "Tesoura: lâmina de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a2/ativo.svg",
+    "attack": "gon_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "scissors",
+    "concept": "Tesoura: lâmina de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a2/trajetoria.svg",
+    "attack": "gon_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "scissors",
+    "concept": "Tesoura: lâmina de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a2/impacto.svg",
+    "attack": "gon_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "scissors",
+    "concept": "Tesoura: lâmina de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a2/dissipacao.svg",
+    "attack": "gon_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "scissors",
+    "concept": "Tesoura: lâmina de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a3/preparacao.svg",
+    "attack": "gon_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "paper",
+    "concept": "Papel: projétil de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a3/ativo.svg",
+    "attack": "gon_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "paper",
+    "concept": "Papel: projétil de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a3/trajetoria.svg",
+    "attack": "gon_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "paper",
+    "concept": "Papel: projétil de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a3/impacto.svg",
+    "attack": "gon_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "paper",
+    "concept": "Papel: projétil de Nen"
+  },
+  {
+    "path": "imagens/combat36/gon_a3/dissipacao.svg",
+    "attack": "gon_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "paper",
+    "concept": "Papel: projétil de Nen"
+  },
+  {
+    "path": "imagens/combat36/meruem_a1/preparacao.svg",
+    "attack": "meruem_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tail",
+    "concept": "Cauda segmentada"
+  },
+  {
+    "path": "imagens/combat36/meruem_a1/ativo.svg",
+    "attack": "meruem_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tail",
+    "concept": "Cauda segmentada"
+  },
+  {
+    "path": "imagens/combat36/meruem_a1/trajetoria.svg",
+    "attack": "meruem_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tail",
+    "concept": "Cauda segmentada"
+  },
+  {
+    "path": "imagens/combat36/meruem_a1/impacto.svg",
+    "attack": "meruem_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tail",
+    "concept": "Cauda segmentada"
+  },
+  {
+    "path": "imagens/combat36/meruem_a1/dissipacao.svg",
+    "attack": "meruem_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "tail",
+    "concept": "Cauda segmentada"
+  },
+  {
+    "path": "imagens/combat36/meruem_a2/preparacao.svg",
+    "attack": "meruem_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "en",
+    "concept": "Campo de Nen em pulsos"
+  },
+  {
+    "path": "imagens/combat36/meruem_a2/ativo.svg",
+    "attack": "meruem_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "en",
+    "concept": "Campo de Nen em pulsos"
+  },
+  {
+    "path": "imagens/combat36/meruem_a2/trajetoria.svg",
+    "attack": "meruem_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "en",
+    "concept": "Campo de Nen em pulsos"
+  },
+  {
+    "path": "imagens/combat36/meruem_a2/impacto.svg",
+    "attack": "meruem_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "en",
+    "concept": "Campo de Nen em pulsos"
+  },
+  {
+    "path": "imagens/combat36/meruem_a2/dissipacao.svg",
+    "attack": "meruem_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "en",
+    "concept": "Campo de Nen em pulsos"
+  },
+  {
+    "path": "imagens/combat36/meruem_a3/preparacao.svg",
+    "attack": "meruem_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "aurabeam",
+    "concept": "Feixe de aura"
+  },
+  {
+    "path": "imagens/combat36/meruem_a3/ativo.svg",
+    "attack": "meruem_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "aurabeam",
+    "concept": "Feixe de aura"
+  },
+  {
+    "path": "imagens/combat36/meruem_a3/trajetoria.svg",
+    "attack": "meruem_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "aurabeam",
+    "concept": "Feixe de aura"
+  },
+  {
+    "path": "imagens/combat36/meruem_a3/impacto.svg",
+    "attack": "meruem_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "aurabeam",
+    "concept": "Feixe de aura"
+  },
+  {
+    "path": "imagens/combat36/meruem_a3/dissipacao.svg",
+    "attack": "meruem_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "aurabeam",
+    "concept": "Feixe de aura"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a1/preparacao.svg",
+    "attack": "chrollo_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "nen",
+    "concept": "Pulso com livro"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a1/ativo.svg",
+    "attack": "chrollo_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "nen",
+    "concept": "Pulso com livro"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a1/trajetoria.svg",
+    "attack": "chrollo_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "nen",
+    "concept": "Pulso com livro"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a1/impacto.svg",
+    "attack": "chrollo_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "nen",
+    "concept": "Pulso com livro"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a1/dissipacao.svg",
+    "attack": "chrollo_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "nen",
+    "concept": "Pulso com livro"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a2/preparacao.svg",
+    "attack": "chrollo_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sunmoon",
+    "concept": "Marcas Sol e Lua"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a2/ativo.svg",
+    "attack": "chrollo_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sunmoon",
+    "concept": "Marcas Sol e Lua"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a2/trajetoria.svg",
+    "attack": "chrollo_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sunmoon",
+    "concept": "Marcas Sol e Lua"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a2/impacto.svg",
+    "attack": "chrollo_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sunmoon",
+    "concept": "Marcas Sol e Lua"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a2/dissipacao.svg",
+    "attack": "chrollo_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "sunmoon",
+    "concept": "Marcas Sol e Lua"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a3/preparacao.svg",
+    "attack": "chrollo_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "pages",
+    "concept": "Páginas em movimento"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a3/ativo.svg",
+    "attack": "chrollo_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "pages",
+    "concept": "Páginas em movimento"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a3/trajetoria.svg",
+    "attack": "chrollo_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "pages",
+    "concept": "Páginas em movimento"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a3/impacto.svg",
+    "attack": "chrollo_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "pages",
+    "concept": "Páginas em movimento"
+  },
+  {
+    "path": "imagens/combat36/chrollo_a3/dissipacao.svg",
+    "attack": "chrollo_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "pages",
+    "concept": "Páginas em movimento"
+  },
+  {
+    "path": "imagens/combat36/kevin_a1/preparacao.svg",
+    "attack": "kevin_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mineral",
+    "concept": "Punho mineral facetado"
+  },
+  {
+    "path": "imagens/combat36/kevin_a1/ativo.svg",
+    "attack": "kevin_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mineral",
+    "concept": "Punho mineral facetado"
+  },
+  {
+    "path": "imagens/combat36/kevin_a1/trajetoria.svg",
+    "attack": "kevin_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mineral",
+    "concept": "Punho mineral facetado"
+  },
+  {
+    "path": "imagens/combat36/kevin_a1/impacto.svg",
+    "attack": "kevin_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mineral",
+    "concept": "Punho mineral facetado"
+  },
+  {
+    "path": "imagens/combat36/kevin_a1/dissipacao.svg",
+    "attack": "kevin_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mineral",
+    "concept": "Punho mineral facetado"
+  },
+  {
+    "path": "imagens/combat36/kevin_a2/preparacao.svg",
+    "attack": "kevin_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "crystals",
+    "concept": "Cristais emergentes"
+  },
+  {
+    "path": "imagens/combat36/kevin_a2/ativo.svg",
+    "attack": "kevin_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "crystals",
+    "concept": "Cristais emergentes"
+  },
+  {
+    "path": "imagens/combat36/kevin_a2/trajetoria.svg",
+    "attack": "kevin_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "crystals",
+    "concept": "Cristais emergentes"
+  },
+  {
+    "path": "imagens/combat36/kevin_a2/impacto.svg",
+    "attack": "kevin_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "crystals",
+    "concept": "Cristais emergentes"
+  },
+  {
+    "path": "imagens/combat36/kevin_a2/dissipacao.svg",
+    "attack": "kevin_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "crystals",
+    "concept": "Cristais emergentes"
+  },
+  {
+    "path": "imagens/combat36/kevin_a3/preparacao.svg",
+    "attack": "kevin_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shard",
+    "concept": "Estilhaço em rotação"
+  },
+  {
+    "path": "imagens/combat36/kevin_a3/ativo.svg",
+    "attack": "kevin_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shard",
+    "concept": "Estilhaço em rotação"
+  },
+  {
+    "path": "imagens/combat36/kevin_a3/trajetoria.svg",
+    "attack": "kevin_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shard",
+    "concept": "Estilhaço em rotação"
+  },
+  {
+    "path": "imagens/combat36/kevin_a3/impacto.svg",
+    "attack": "kevin_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shard",
+    "concept": "Estilhaço em rotação"
+  },
+  {
+    "path": "imagens/combat36/kevin_a3/dissipacao.svg",
+    "attack": "kevin_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "shard",
+    "concept": "Estilhaço em rotação"
+  },
+  {
+    "path": "imagens/combat36/gwen_a1/preparacao.svg",
+    "attack": "gwen_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "disc",
+    "concept": "Disco de mana"
+  },
+  {
+    "path": "imagens/combat36/gwen_a1/ativo.svg",
+    "attack": "gwen_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "disc",
+    "concept": "Disco de mana"
+  },
+  {
+    "path": "imagens/combat36/gwen_a1/trajetoria.svg",
+    "attack": "gwen_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "disc",
+    "concept": "Disco de mana"
+  },
+  {
+    "path": "imagens/combat36/gwen_a1/impacto.svg",
+    "attack": "gwen_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "disc",
+    "concept": "Disco de mana"
+  },
+  {
+    "path": "imagens/combat36/gwen_a1/dissipacao.svg",
+    "attack": "gwen_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "disc",
+    "concept": "Disco de mana"
+  },
+  {
+    "path": "imagens/combat36/gwen_a2/preparacao.svg",
+    "attack": "gwen_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "platform",
+    "concept": "Plataforma poligonal"
+  },
+  {
+    "path": "imagens/combat36/gwen_a2/ativo.svg",
+    "attack": "gwen_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "platform",
+    "concept": "Plataforma poligonal"
+  },
+  {
+    "path": "imagens/combat36/gwen_a2/trajetoria.svg",
+    "attack": "gwen_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "platform",
+    "concept": "Plataforma poligonal"
+  },
+  {
+    "path": "imagens/combat36/gwen_a2/impacto.svg",
+    "attack": "gwen_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "platform",
+    "concept": "Plataforma poligonal"
+  },
+  {
+    "path": "imagens/combat36/gwen_a2/dissipacao.svg",
+    "attack": "gwen_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "platform",
+    "concept": "Plataforma poligonal"
+  },
+  {
+    "path": "imagens/combat36/gwen_a3/preparacao.svg",
+    "attack": "gwen_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mana",
+    "concept": "Esfera de mana com órbita"
+  },
+  {
+    "path": "imagens/combat36/gwen_a3/ativo.svg",
+    "attack": "gwen_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mana",
+    "concept": "Esfera de mana com órbita"
+  },
+  {
+    "path": "imagens/combat36/gwen_a3/trajetoria.svg",
+    "attack": "gwen_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mana",
+    "concept": "Esfera de mana com órbita"
+  },
+  {
+    "path": "imagens/combat36/gwen_a3/impacto.svg",
+    "attack": "gwen_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mana",
+    "concept": "Esfera de mana com órbita"
+  },
+  {
+    "path": "imagens/combat36/gwen_a3/dissipacao.svg",
+    "attack": "gwen_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "mana",
+    "concept": "Esfera de mana com órbita"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a1/preparacao.svg",
+    "attack": "vilgax_a1",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "cyber",
+    "concept": "Punho cibernético"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a1/ativo.svg",
+    "attack": "vilgax_a1",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "cyber",
+    "concept": "Punho cibernético"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a1/trajetoria.svg",
+    "attack": "vilgax_a1",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "cyber",
+    "concept": "Punho cibernético"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a1/impacto.svg",
+    "attack": "vilgax_a1",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "cyber",
+    "concept": "Punho cibernético"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a1/dissipacao.svg",
+    "attack": "vilgax_a1",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "cyber",
+    "concept": "Punho cibernético"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a2/preparacao.svg",
+    "attack": "vilgax_a2",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "conquest",
+    "concept": "Choque concêntrico industrial"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a2/ativo.svg",
+    "attack": "vilgax_a2",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "conquest",
+    "concept": "Choque concêntrico industrial"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a2/trajetoria.svg",
+    "attack": "vilgax_a2",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "conquest",
+    "concept": "Choque concêntrico industrial"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a2/impacto.svg",
+    "attack": "vilgax_a2",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "conquest",
+    "concept": "Choque concêntrico industrial"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a2/dissipacao.svg",
+    "attack": "vilgax_a2",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "conquest",
+    "concept": "Choque concêntrico industrial"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a3/preparacao.svg",
+    "attack": "vilgax_a3",
+    "stage": "preparacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "alien",
+    "concept": "Feixe alienígena com segmentos"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a3/ativo.svg",
+    "attack": "vilgax_a3",
+    "stage": "ativo",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "alien",
+    "concept": "Feixe alienígena com segmentos"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a3/trajetoria.svg",
+    "attack": "vilgax_a3",
+    "stage": "trajetoria",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "alien",
+    "concept": "Feixe alienígena com segmentos"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a3/impacto.svg",
+    "attack": "vilgax_a3",
+    "stage": "impacto",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "alien",
+    "concept": "Feixe alienígena com segmentos"
+  },
+  {
+    "path": "imagens/combat36/vilgax_a3/dissipacao.svg",
+    "attack": "vilgax_a3",
+    "stage": "dissipacao",
+    "viewBox": "0 0 256 256",
+    "pivot": [
+      128,
+      128
+    ],
+    "style": "alien",
+    "concept": "Feixe alienígena com segmentos"
+  }
+]

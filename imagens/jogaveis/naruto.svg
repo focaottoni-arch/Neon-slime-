@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Naruto Uzumaki">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"></g>
+  <g id="acessorios-posteriores"></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#30344c" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#f27e32" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#25304d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"> <path d="M63 77v22M48 78h32" fill="none" stroke="#f3a45e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#f4bb8a" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M36 56 32 36 42 38 38 25 50 31 52 15 62 27 69 11 77 27 87 19 89 33 102 30 94 52 87 61 82 44 73 54 67 43 59 54 54 45 46 58 44 47Z" fill="#ffd13f" stroke="#192031" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><path d="M43 62l6 1m-7 3 6 1m43-5-6 1m7 3-6 1" fill="none" stroke="#a96359" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="53" cy="57" r="3" fill="#192031"/><circle cx="75" cy="57" r="3" fill="#192031"/> <path d="M43 60l7 1m-8 3 7 1m-8 3 8 1m36-9-7 1m8 3-7 1m8 3-8 1" fill="none" stroke="#ae675d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"><path d="M38 43Q65 37 90 43V52Q64 47 38 53Z" fill="#383b56"/><path d="M51 41Q64 38 77 41V50Q64 48 51 50Z" fill="#c5cbd5" stroke="#738397" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 46q-.5-4 4-4 5 0 4 3l-3 2-3-1m7-3 3-2" fill="none" stroke="#526278" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#f4bb8a"/><circle cx="94" cy="86" r="8.3" fill="#f4bb8a"/></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aura Sphere Suprema">
+  <g id="carregamento"><path d="M5 61l8-7 7 8-7 8Z" fill="#8bc9ff80" stroke="#8bc9ff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="62" r="2.6" fill="#fff9df"/></g>
+  <g id="execucao"><circle cx="73" cy="56" r="36" fill="#8bc9ff55"/><circle cx="73" cy="56" r="29" fill="#8bc9ff"/><path d="M24 64Q43 29 74 30T109 58Q104 81 81 82 58 86 36 76 17 70 32 62" fill="#8bc9ff45" stroke="#fff9df" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 69q18-14 35-10 12 4 28-8" fill="none" stroke="#8bc9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="54" r="12.47" fill="#eaf8ff"/></g>
+  <g id="impacto"><path d="M100 57l8-11 1 10 13 1-11 5-1 11-6-8-11 1Z" fill="#8bc9ff89" stroke="#fff9df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="particulas"><circle cx="17" cy="59" r="2" fill="#8bc9ffb9"/><circle cx="36" cy="37" r="1.8" fill="#8bc9ffb9"/><circle cx="51" cy="89" r="2.4" fill="#8bc9ffb9"/><circle cx="72" cy="23" r="1.5" fill="#8bc9ffb9"/><circle cx="85" cy="93" r="1.7" fill="#8bc9ffb9"/><circle cx="102" cy="78" r="2" fill="#8bc9ffb9"/><circle cx="115" cy="35" r="1.4" fill="#8bc9ffb9"/></g>
+</svg>

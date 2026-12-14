@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Adaptação avançada (adaptação)">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#e8c56e18"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#e8c56e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M28 69 14 75 27 94M100 69l14 6-13 19" fill="none" stroke="#e0c47c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#22252e" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#bcb0a4" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#838078" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M44 81 74 102M56 75 87 96" fill="none" stroke="#f2e2b7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#eee9da" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M34 58 20 43 42 47 41 33 51 43 58 32 64 45 69 32 78 43 88 34 87 47 109 43 92 59 82 54 46 54Z" fill="#eee9da" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#192031"/><circle cx="75" cy="56" r="3" fill="#192031"/><path d="M50 50l7 1m14 0 7-1" fill="none" stroke="#192031" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios"><ellipse cx="64" cy="21" rx="22" ry="12" fill="#ae792b"/><ellipse cx="64" cy="21" rx="17" ry="8" fill="#263345"/><path d="M43 21H85M64 9V33M49 14 79 28M79 14 49 28" fill="none" stroke="#f7d16b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="64" cy="21" r="4" fill="#fff0a3"/></g>
+  <g id="armas"><path d="M92 89 119 73" fill="none" stroke="#d7e5ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#eee9da"/><circle cx="94" cy="86" r="8.3" fill="#eee9da"/></g>
+</svg>

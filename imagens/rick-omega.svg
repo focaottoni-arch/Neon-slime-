@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180">
+<defs>
+<g id="compact-silhouette"><circle cx="80" cy="85" r="72" fill="#65ff30" opacity=".12"/><circle cx="80" cy="85" r="64" fill="none" stroke="#8aff35" stroke-width="3" stroke-dasharray="12 8"/><path d="M58 125L53 163H69L80 135L91 163H107L102 125Z" fill="#3d5058" stroke="#9aff55" stroke-width="2"/><path d="M50 65L34 120L58 139H102L126 120L110 65Z" fill="#d9e6e8" stroke="#60747d" stroke-width="3"/><path d="M58 72H102L109 115L80 133L51 115Z" fill="#40565d"/><circle cx="80" cy="99" r="15" fill="#6bff31"/><circle cx="80" cy="99" r="7" fill="#efffcf"/><path d="M52 58L32 39L48 33L34 15L61 22L60 3L80 19L100 3L101 22L126 15L112 36L132 48L108 60Z" fill="#9ee7f4"/><ellipse cx="80" cy="43" rx="25" ry="27" fill="#d9c6aa"/><rect x="52" y="30" width="56" height="23" rx="8" fill="#344b52"/><ellipse cx="68" cy="41" rx="8" ry="5" fill="#8aff35"/><ellipse cx="92" cy="41" rx="8" ry="5" fill="#8aff35"/><rect x="19" y="75" width="22" height="40" rx="7" fill="#8b9ca4"/><rect x="119" y="75" width="22" height="40" rx="7" fill="#8b9ca4"/><rect x="22" y="84" width="16" height="12" rx="3" fill="#8aff35"/><rect x="122" y="84" width="16" height="12" rx="3" fill="#8aff35"/></g>
+<clipPath id="compact-section-0"><rect width="160" y="12.600" height="86.400"/></clipPath>
+<clipPath id="compact-section-1"><rect width="160" y="98.680" height="38.120"/></clipPath>
+<clipPath id="compact-section-2"><rect width="160" y="136.480" height="43.520"/></clipPath>
+</defs>
+<g clip-path="url(#compact-section-0)"><use href="#compact-silhouette" transform="matrix(1.07 0 0 1.14286 -5.600 12.600)"/></g>
+<g clip-path="url(#compact-section-1)"><use href="#compact-silhouette" transform="matrix(1.07 0 0 0.91304 -5.600 29.974)"/></g>
+<g clip-path="url(#compact-section-2)"><use href="#compact-silhouette" transform="matrix(1.07 0 0 0.68571 -5.600 56.571)"/></g>
+</svg>

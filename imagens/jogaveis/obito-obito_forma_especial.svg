@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Jinchuuriki do Dez-Caudas">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#cee1de18"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#cee1de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M38 59 22 48 28 76 19 98 43 103H85l24-5-9-22 6-28-16 11Z" fill="#e1dfd5" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#29314a" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#d4d4c9" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#db655a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#eae0d1" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M36 56 32 36 42 38 38 25 50 31 52 15 62 27 69 11 77 27 87 19 89 33 102 30 94 52 87 61 82 44 73 54 67 43 59 54 54 45 46 58 44 47Z" fill="#e2e4df" stroke="#192031" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><circle cx="53" cy="55" r="3" fill="#a05c72"/><circle cx="75" cy="55" r="3" fill="#a381ce"/><path d="M75 48q8 8 1 13m5-16q11 11 1 19" fill="none" stroke="#ad9388" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#eae0d1"/><circle cx="94" cy="86" r="8.3" fill="#eae0d1"/></g>
+</svg>

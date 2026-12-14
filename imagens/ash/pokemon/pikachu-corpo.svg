@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Pikachu">
+  <g id="sombra"><ellipse cx="64" cy="115" rx="31" ry="6" fill="#1016276b" /></g>
+  <g id="corpo"><path d="M41 72q23-11 44 0l7 17q3 19-25 19-31 1-34-13Z" fill="#ffd760" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /><path d="M80 82l12 3-1 5-12-4ZM78 92l13 3-2 5-14-4Z" fill="#b97644" /></g>
+  <g id="cabeca"><path d="M34 61q-1-23 29-24 27-3 33 19 6 22-27 23-31 4-35-18Z" fill="#ffe16b" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+  <g id="rosto"><circle cx="51" cy="55" r="3.2" fill="#20283d" /><circle cx="76" cy="55" r="3.2" fill="#20283d" /><circle cx="50.3" cy="54.2" r="1" fill="#fff1dd" /><circle cx="75.3" cy="54.2" r="1" fill="#fff1dd" /><circle cx="41" cy="65" r="6.5" fill="#ec5b55" /><circle cx="86" cy="64" r="6.5" fill="#ec5b55" /><circle cx="64" cy="61" r="2" fill="#20283d" /><path d="M60 65q4 4 8 0" fill="none" stroke="#20283d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+  <g id="bracos"><path d="M37 80q-9 1-8 10 7 7 13 1Zm51 0q9 1 8 10-7 7-13 1Z" fill="#ffd15b" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+  <g id="bone-z"><g id="bone-do-ash" visibility="hidden"><path d="M42 45q0-13 19-18 19 2 22 16l-12 6H45Z" fill="#e14e5c" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /><path d="M52 44q1-13 16-14 11 4 12 13Z" fill="#fffaed" /><path d="M50 44l31-3 11 5-10 5-29-1Z" fill="#df5362" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+</svg>

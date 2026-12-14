@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ben 10">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#bdebd918"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#bdebd9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M27 84 16 58 31 60 29 44 46 61 43 93ZM101 84 112 58 97 60 99 44 82 61 85 93Z" fill="#7cc8b5" stroke="#bdebd9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#273343" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#556974" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#bdebd9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M42 76 59 79 64 89 69 79 86 76 87 96 75 103H53L41 96Z" fill="#61767d" stroke="#b4e4d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 81l7 8-7 8-7-8Z" fill="#bce6d8"/></g>
+  <g id="cabeca"><path d="M39 47 48 30 65 24 86 34 92 49 86 65 73 76 52 73 40 62Z" fill="#97d9c8" stroke="#589f94" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="cabelo"><path d="M36 56 32 36 42 38 38 25 50 31 52 15 62 27 69 11 77 27 87 19 89 33 102 30 94 52 87 61 82 44 73 54 67 43 59 54 54 45 46 58 44 47Z" fill="#65b7ab" stroke="#192031" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><path d="M47 51 58 51 58 57 50 56ZM81 51H70v6l8-1Z" fill="#e2f6a3"/><path d="M64 28 61 46 65 62 60 72m10-28 13-7" fill="none" stroke="#67b1a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#96dccb"/><circle cx="94" cy="86" r="8.3" fill="#96dccb"/></g>
+</svg>

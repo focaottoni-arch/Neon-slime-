@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Broly">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"></g>
+  <g id="acessorios-posteriores"></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#4e4269" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#42354b" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#a3c847" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M45 84 56 91 64 85 73 91 83 84 88 102 75 99 72 108 61 101 51 109 50 100 40 103Z" fill="#a7c34a" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 75 64 81 75 75" fill="none" stroke="#f5c786" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/> <path d="M40 78 49 74 56 81 51 88 39 85ZM88 78 79 74 72 81 77 88 89 85Z" fill="#58505c"/><path d="M47 92l13 3m7 0 14-3" fill="none" stroke="#c0d264" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#dca27c" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M32 58 22 43 36 42 28 30 42 32 40 20 53 27 57 14 66 24 77 10 80 26 95 22 93 33 108 35 96 44 102 49 88 58 82 48 75 54 65 46 55 55 46 46 40 58Z" fill="#29283a" stroke="#5b5770" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#192031"/><circle cx="75" cy="56" r="3" fill="#192031"/><path d="M50 50l7 1m14 0 7-1" fill="none" stroke="#192031" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#dca27c"/><circle cx="94" cy="86" r="8.3" fill="#dca27c"/></g>
+</svg>

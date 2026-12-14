@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Invocação de Charizard">
+  <g id="emblema"><path d="M29 29 64 12 99 29 114 64 99 99 64 116 29 99 14 64Z" fill="#ffae6b19" stroke="#ffae6bb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="simbolo" transform="translate(15 15) scale(.765)"><path d="M7 69Q19 58 39 55 30 49 38 41 55 48 78 37l14-13 2 12 23-12-6 14 11 4-20 16 21 4-26 12-3 7-21-3-15 9-14-4-17 4-12-9-17-2Z" fill="#f4774a" stroke="#ffae6b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 68Q54 50 102 45L87 57l19 2Q53 80 13 68Z" fill="#ffd779"/><path d="M15 69Q53 59 87 54" fill="none" stroke="#fff9df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="raridade"><circle cx="50.5" cy="105" r="2.2" fill="#ffae6b"/><circle cx="59.5" cy="105" r="2.2" fill="#ffae6b"/><circle cx="68.5" cy="105" r="2.2" fill="#ffae6b"/><circle cx="77.5" cy="105" r="2.2" fill="#ffae6b"/></g>
+</svg>

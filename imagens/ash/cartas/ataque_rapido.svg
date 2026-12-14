@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ataque Rápido">
+  <g id="emblema"><path d="M29 29 64 12 99 29 114 64 99 99 64 116 29 99 14 64Z" fill="#fff79e19" stroke="#fff79eb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="simbolo" transform="translate(15 15) scale(.765)"><path d="M7 87Q31 62 105 47 119 46 118 60 88 81 20 94Z" fill="#fff79e77"/><path d="M9 83 Q45 59 108 53M23 92Q70 67 122 61M3 65Q41 52 86 46" fill="none" stroke="#fff79e" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 77Q84 55 116 54" fill="none" stroke="#fff9df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="raridade"><circle cx="64.0" cy="105" r="2.2" fill="#fff79e"/></g>
+</svg>

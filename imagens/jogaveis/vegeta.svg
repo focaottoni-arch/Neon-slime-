@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Vegeta">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"></g>
+  <g id="acessorios-posteriores"></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#344462" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#2e58ad" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#e5bc6b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M48 76H80L84 88 77 99H51L44 88Z" fill="#eff4f3"/><path d="M51 88H77L73 96H55Z" fill="#e3b76b"/><path d="M51 84H77" fill="none" stroke="#a3c8df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#f5c09b" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M37 57 31 37 40 26 43 13 50 22 58 8 64 23 72 10 80 25 85 15 90 31 95 44 89 59 84 48Q74 39 64 51 55 39 45 47Z" fill="#222938" stroke="#586484" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#242234"/><circle cx="75" cy="56" r="3" fill="#242234"/><path d="M49 50l9 4m13 0 9-4" fill="none" stroke="#493646" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="9" fill="#202537"/><circle cx="34" cy="86" r="7.4" fill="#edf0f5"/><circle cx="94" cy="87" r="9" fill="#202537"/><circle cx="94" cy="86" r="7.4" fill="#edf0f5"/></g>
+</svg>

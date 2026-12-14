@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aerial Ace">
+  <g id="carregamento"><path d="M5 61l8-7 7 8-7 8Z" fill="#9fdff880" stroke="#9fdff8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="62" r="2.6" fill="#fff9df"/></g>
+  <g id="execucao"><path d="M7 87Q31 62 105 47 119 46 118 60 88 81 20 94Z" fill="#9fdff877"/><path d="M9 83 Q45 59 108 53M23 92Q70 67 122 61M3 65Q41 52 86 46" fill="none" stroke="#9fdff8" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 77Q84 55 116 54" fill="none" stroke="#fff9df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="impacto"><path d="M100 57l8-11 1 10 13 1-11 5-1 11-6-8-11 1Z" fill="#9fdff889" stroke="#fff9df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="particulas"><circle cx="17" cy="59" r="2" fill="#9fdff8b9"/><circle cx="36" cy="37" r="1.8" fill="#9fdff8b9"/><circle cx="51" cy="89" r="2.4" fill="#9fdff8b9"/><circle cx="72" cy="23" r="1.5" fill="#9fdff8b9"/><circle cx="85" cy="93" r="1.7" fill="#9fdff8b9"/><circle cx="102" cy="78" r="2" fill="#9fdff8b9"/><circle cx="115" cy="35" r="1.4" fill="#9fdff8b9"/></g>
+</svg>

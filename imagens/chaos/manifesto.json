@@ -1,0 +1,1488 @@
+{
+  "versao": "chaos-concept-2",
+  "total": 93,
+  "assets": {
+    "chaos/icons/heart.svg": {
+      "id": "chaos.icons.heart",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle heart",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/damage.svg": {
+      "id": "chaos.icons.damage",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle damage",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/defense.svg": {
+      "id": "chaos.icons.defense",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle defense",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/regen.svg": {
+      "id": "chaos.icons.regen",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle regen",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/lifesteal.svg": {
+      "id": "chaos.icons.lifesteal",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle lifesteal",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/move.svg": {
+      "id": "chaos.icons.move",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle move",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/attack_speed.svg": {
+      "id": "chaos.icons.attack_speed",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle attack_speed",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/range.svg": {
+      "id": "chaos.icons.range",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle range",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/area.svg": {
+      "id": "chaos.icons.area",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle area",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/luck.svg": {
+      "id": "chaos.icons.luck",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle luck",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/cooldown.svg": {
+      "id": "chaos.icons.cooldown",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle cooldown",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/critical.svg": {
+      "id": "chaos.icons.critical",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle critical",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/xp.svg": {
+      "id": "chaos.icons.xp",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle xp",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/magnet.svg": {
+      "id": "chaos.icons.magnet",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle magnet",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/projectile.svg": {
+      "id": "chaos.icons.projectile",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle projectile",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/transform.svg": {
+      "id": "chaos.icons.transform",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle transform",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/summon.svg": {
+      "id": "chaos.icons.summon",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle summon",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/brain.svg": {
+      "id": "chaos.icons.brain",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle brain",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/player.svg": {
+      "id": "chaos.icons.player",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle player",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/spectator.svg": {
+      "id": "chaos.icons.spectator",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle spectator",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/team.svg": {
+      "id": "chaos.icons.team",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle team",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/ffa.svg": {
+      "id": "chaos.icons.ffa",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle ffa",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/boss.svg": {
+      "id": "chaos.icons.boss",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle boss",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/plus.svg": {
+      "id": "chaos.icons.plus",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle plus",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/remove.svg": {
+      "id": "chaos.icons.remove",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle remove",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/edit.svg": {
+      "id": "chaos.icons.edit",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle edit",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/save.svg": {
+      "id": "chaos.icons.save",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle save",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/reset.svg": {
+      "id": "chaos.icons.reset",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle reset",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/search.svg": {
+      "id": "chaos.icons.search",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle search",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/settings.svg": {
+      "id": "chaos.icons.settings",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle settings",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/cards.svg": {
+      "id": "chaos.icons.cards",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle cards",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/map.svg": {
+      "id": "chaos.icons.map",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle map",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/play.svg": {
+      "id": "chaos.icons.play",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle play",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/pause.svg": {
+      "id": "chaos.icons.pause",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle pause",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/speed.svg": {
+      "id": "chaos.icons.speed",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle speed",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/camera.svg": {
+      "id": "chaos.icons.camera",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle camera",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/infinity.svg": {
+      "id": "chaos.icons.infinity",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle infinity",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/info.svg": {
+      "id": "chaos.icons.info",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle info",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/check.svg": {
+      "id": "chaos.icons.check",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle check",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/back.svg": {
+      "id": "chaos.icons.back",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle back",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/swap.svg": {
+      "id": "chaos.icons.swap",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle swap",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/filter.svg": {
+      "id": "chaos.icons.filter",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle filter",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/trophy.svg": {
+      "id": "chaos.icons.trophy",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle trophy",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/target_ai.svg": {
+      "id": "chaos.icons.target_ai",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle target_ai",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/phase.svg": {
+      "id": "chaos.icons.phase",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle phase",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/icons/friendly_fire.svg": {
+      "id": "chaos.icons.friendly_fire",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Controle friendly_fire",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/teams/azul.svg": {
+      "id": "chaos.teams.azul",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Equipe A azul",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/teams/vermelha.svg": {
+      "id": "chaos.teams.vermelha",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Equipe B vermelha",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/teams/verde.svg": {
+      "id": "chaos.teams.verde",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Equipe C verde",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/teams/dourada.svg": {
+      "id": "chaos.teams.dourada",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Equipe D dourada",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_comum.svg": {
+      "id": "chaos.cards.frame_comum",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade comum",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_rara.svg": {
+      "id": "chaos.cards.frame_rara",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade rara",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_epica.svg": {
+      "id": "chaos.cards.frame_epica",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade epica",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_lendaria.svg": {
+      "id": "chaos.cards.frame_lendaria",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade lendaria",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_mitica.svg": {
+      "id": "chaos.cards.frame_mitica",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade mitica",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_secret.svg": {
+      "id": "chaos.cards.frame_secret",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade secret",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/frame_quebrada.svg": {
+      "id": "chaos.cards.frame_quebrada",
+      "tipo": "moldura",
+      "viewBox": [
+        0,
+        0,
+        120,
+        160
+      ],
+      "pivo": [
+        60.0,
+        80.0
+      ],
+      "finalidade": "Moldura de raridade quebrada",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/killua_yoyo_duplo.svg": {
+      "id": "chaos.cards.killua_yoyo_duplo",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Arte de referência da carta yoyo_duplo; catálogo definitivo do jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/killua_corrente_eletrica.svg": {
+      "id": "chaos.cards.killua_corrente_eletrica",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Arte de referência da carta corrente_eletrica; catálogo definitivo do jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/killua_palma_paralisante.svg": {
+      "id": "chaos.cards.killua_palma_paralisante",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Arte de referência da carta palma_paralisante; catálogo definitivo do jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/killua_passos_eletricos.svg": {
+      "id": "chaos.cards.killua_passos_eletricos",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Arte de referência da carta passos_eletricos; catálogo definitivo do jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/killua_godspeed.svg": {
+      "id": "chaos.cards.killua_godspeed",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Arte de referência da carta godspeed; catálogo definitivo do jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/cards/killua_whirlwind.svg": {
+      "id": "chaos.cards.killua_whirlwind",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Arte de referência da carta whirlwind; catálogo definitivo do jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/panel.svg": {
+      "id": "chaos.ui.panel",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        320,
+        200
+      ],
+      "pivo": [
+        160.0,
+        100.0
+      ],
+      "finalidade": "Painel, usar como fundo 9-slice/CSS",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/button_primary.svg": {
+      "id": "chaos.ui.button_primary",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        180,
+        48
+      ],
+      "pivo": [
+        90.0,
+        24.0
+      ],
+      "finalidade": "Fundo de botão, texto acessível por HTML",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/button_secondary.svg": {
+      "id": "chaos.ui.button_secondary",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        180,
+        48
+      ],
+      "pivo": [
+        90.0,
+        24.0
+      ],
+      "finalidade": "Fundo de botão, texto acessível por HTML",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/button_danger.svg": {
+      "id": "chaos.ui.button_danger",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        180,
+        48
+      ],
+      "pivo": [
+        90.0,
+        24.0
+      ],
+      "finalidade": "Fundo de botão, texto acessível por HTML",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/button_selected.svg": {
+      "id": "chaos.ui.button_selected",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        180,
+        48
+      ],
+      "pivo": [
+        90.0,
+        24.0
+      ],
+      "finalidade": "Fundo de botão, texto acessível por HTML",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/toggle_on.svg": {
+      "id": "chaos.ui.toggle_on",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "pivo": [
+        32.0,
+        16.0
+      ],
+      "finalidade": "Interruptor on",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/toggle_off.svg": {
+      "id": "chaos.ui.toggle_off",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "pivo": [
+        32.0,
+        16.0
+      ],
+      "finalidade": "Interruptor off",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/slider_track.svg": {
+      "id": "chaos.ui.slider_track",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        200,
+        20
+      ],
+      "pivo": [
+        100.0,
+        10.0
+      ],
+      "finalidade": "Referência visual de slider; largura/posição dinâmicas no jogo",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/hp_track.svg": {
+      "id": "chaos.ui.hp_track",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        200,
+        20
+      ],
+      "pivo": [
+        100.0,
+        10.0
+      ],
+      "finalidade": "Barra de vida; preenchimento controlado pela engine",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/slot_empty.svg": {
+      "id": "chaos.ui.slot_empty",
+      "tipo": "componente",
+      "viewBox": [
+        0,
+        0,
+        150,
+        88
+      ],
+      "pivo": [
+        75.0,
+        44.0
+      ],
+      "finalidade": "Slot vazio de combatente",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/ui/selection_ring.svg": {
+      "id": "chaos.ui.selection_ring",
+      "tipo": "ícone",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivo": [
+        32.0,
+        32.0
+      ],
+      "finalidade": "Indicador de seleção do espectador",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/maps/divina.svg": {
+      "id": "chaos.maps.divina",
+      "tipo": "cenário conceitual",
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "pivo": [
+        320.0,
+        180.0
+      ],
+      "finalidade": "Miniatura de arena divina; não define colisão",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/maps/neon.svg": {
+      "id": "chaos.maps.neon",
+      "tipo": "cenário conceitual",
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "pivo": [
+        320.0,
+        180.0
+      ],
+      "finalidade": "Miniatura de arena neon; não define colisão",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/maps/shibuya.svg": {
+      "id": "chaos.maps.shibuya",
+      "tipo": "cenário conceitual",
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "pivo": [
+        320.0,
+        180.0
+      ],
+      "finalidade": "Miniatura de arena shibuya; não define colisão",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/maps/ooo.svg": {
+      "id": "chaos.maps.ooo",
+      "tipo": "cenário conceitual",
+      "viewBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "pivo": [
+        320.0,
+        180.0
+      ],
+      "finalidade": "Miniatura de arena ooo; não define colisão",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/01_equipes.svg": {
+      "id": "chaos.layouts.01_equipes",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Seleção por equipes",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/02_status.svg": {
+      "id": "chaos.layouts.02_status",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Configuração individual de atributos",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/03_cartas.svg": {
+      "id": "chaos.layouts.03_cartas",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Cartas exclusivas e gerais por combatente",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/04_ataques_ia.svg": {
+      "id": "chaos.layouts.04_ataques_ia",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Ataques e perfil de IA",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/05_regras.svg": {
+      "id": "chaos.layouts.05_regras",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Revisão e regras de batalha",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/06_mod.svg": {
+      "id": "chaos.layouts.06_mod",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "MOD durante o combate",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/07_free_for_all.svg": {
+      "id": "chaos.layouts.07_free_for_all",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Todos contra todos com duplicatas",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/08_resultado.svg": {
+      "id": "chaos.layouts.08_resultado",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "pivo": [
+        480.0,
+        270.0
+      ],
+      "finalidade": "Resumo de batalha; números fictícios",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/layouts/09_retrato.svg": {
+      "id": "chaos.layouts.09_retrato",
+      "tipo": "layout",
+      "viewBox": [
+        0,
+        0,
+        420,
+        780
+      ],
+      "pivo": [
+        210.0,
+        390.0
+      ],
+      "finalidade": "Rearranjo responsivo em retrato",
+      "origem": "vetor original de referência; não integrado"
+    },
+    "chaos/maps/ringue_artes_marciais.svg": {
+      "id": "chaos.maps.ringue_artes_marciais",
+      "tipo": "referência visual",
+      "viewBox": [
+        0.0,
+        0.0,
+        1200.0,
+        680.0
+      ],
+      "pivo": [
+        600.0,
+        340.0
+      ],
+      "origem": "vetor conceitual V2"
+    },
+    "chaos/preview/zeus_modelo_conceitual.svg": {
+      "id": "chaos.preview.zeus_modelo_conceitual",
+      "tipo": "referência visual",
+      "viewBox": [
+        0.0,
+        0.0,
+        120.0,
+        126.0
+      ],
+      "pivo": [
+        60.0,
+        63.0
+      ],
+      "origem": "vetor conceitual V2"
+    },
+    "chaos/preview/gojo_referencia_3_1.svg": {
+      "id": "chaos.preview.gojo_referencia_3_1",
+      "tipo": "referência visual",
+      "viewBox": [
+        0.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "pivo": [
+        128.0,
+        128.0
+      ],
+      "origem": "modelo antigo 3.1 para prévia"
+    },
+    "chaos/preview/golb_referencia_3_1.svg": {
+      "id": "chaos.preview.golb_referencia_3_1",
+      "tipo": "referência visual",
+      "viewBox": [
+        0.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "pivo": [
+        128.0,
+        128.0
+      ],
+      "origem": "modelo antigo 3.1 para prévia"
+    },
+    "chaos/preview/mahoraga_referencia_3_1.svg": {
+      "id": "chaos.preview.mahoraga_referencia_3_1",
+      "tipo": "referência visual",
+      "viewBox": [
+        0.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "pivo": [
+        128.0,
+        128.0
+      ],
+      "origem": "modelo antigo 3.1 para prévia"
+    },
+    "chaos/layouts/10_ringue_jogavel.svg": {
+      "id": "chaos.layouts.10_ringue_jogavel",
+      "tipo": "referência visual",
+      "viewBox": [
+        0.0,
+        0.0,
+        1200.0,
+        680.0
+      ],
+      "pivo": [
+        600.0,
+        340.0
+      ],
+      "origem": "vetor conceitual V2"
+    }
+  }
+}

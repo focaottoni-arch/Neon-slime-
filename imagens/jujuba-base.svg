@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Princesa Jujuba">
+  <path d="M13 52c1-7 2-17 2-25C15 15 23 10 33 10c12 0 19 8 19 19l1 20c0 6-6 9-14 9H23c-6 0-11-2-10-6Z" fill="#bd3e82"/>
+  <path d="M16 48c2-9 1-14 2-23 1-8 7-13 14-14-10 8-11 19-9 38Z" fill="#f073ae"/>
+  <path d="M25 36h14l8 18a25 25 0 0 1-29 0Z" fill="#b55095"/>
+  <path d="M26 39h13l3 9a25 25 0 0 1-19 0Z" fill="#e981bd"/>
+  <ellipse cx="33" cy="28" rx="14" ry="12" fill="#ffbbd1"/>
+  <ellipse cx="29" cy="29" rx="1.6" ry="2" fill="#382038"/>
+  <ellipse cx="37" cy="29" rx="1.6" ry="2" fill="#382038"/>
+  <path d="m22 17 1-8 6 3 4-10 4 10 6-3 1 8c-6 3-16 3-22 0Z" fill="#ffce67" stroke="#a55561" stroke-width="1.25" stroke-linejoin="round"/>
+  <circle cx="33" cy="13" r="2.3" fill="#63dbe2"/>
+  <ellipse cx="45" cy="44" rx="4.3" ry="3.6" fill="#ffbbd1"/>
+</svg>

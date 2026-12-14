@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Modo Bárion">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#ffa25c18"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#ffa25c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M41 76 16 51 14 27 35 56 51 69 64 62 77 69 93 56 114 27 112 51 87 76 112 91 91 107 64 103 37 107 16 91Z" fill="#ef8058" stroke="#ffd297" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#30344c" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#ee8552" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#25304d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#f4bb8a" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M39 58 34 35 47 36 42 20 55 30 61 10 70 29 85 15 84 35 94 28 92 50 86 61 77 44 67 52 63 43 56 53 49 51 45 59Z" fill="#ff9d61" stroke="#192031" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><path d="M41 49 54 53 64 48 75 53 87 49 83 57 74 63 64 56 54 63 45 57Z" fill="#a53f4a"/><circle cx="54" cy="56" r="2.8" fill="#ffe291"/><circle cx="75" cy="56" r="2.8" fill="#ffe291"/> <path d="M43 60l7 1m-8 3 7 1m-8 3 8 1m36-9-7 1m8 3-7 1m8 3-8 1" fill="none" stroke="#ae675d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"><path d="M39 44Q65 35 90 45V52Q63 45 39 52Z" fill="#35384b"/><path d="M53 43H76V50H53Z" fill="#abb7c7"/><path d="M61 48Q60 44 65 44L69 46 65 48" fill="none" stroke="#56647d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#f4bb8a"/><circle cx="94" cy="86" r="8.3" fill="#f4bb8a"/></g>
+</svg>

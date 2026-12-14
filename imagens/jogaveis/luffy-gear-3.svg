@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Luffy">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#cd8e9118"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#cd8e91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#3b66a5" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#84515d" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#f5c14c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M44 76 64 84 84 76 83 91 64 103 45 91Z" fill="#84515d"/><path d="M43 93Q64 103 85 93" fill="none" stroke="#b78ae0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#f3b48b" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M38 57Q31 29 56 24 79 16 92 36L93 59 86 49 76 43 69 51 62 45 46 60 43 51Z" fill="#292635" stroke="#192031" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#192031"/><circle cx="75" cy="56" r="3" fill="#192031"/><path d="M50 50l7 1m14 0 7-1" fill="none" stroke="#192031" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios"><ellipse cx="64" cy="39" rx="35" ry="9" fill="#d58e37"/><path d="M43 36Q44 16 62 17 82 16 86 36Z" fill="#f4c66e" stroke="#8b5c3b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M43 33Q64 37 86 33L86 37Q64 40 43 37Z" fill="#c84b50"/><path d="M50 65l5-2" fill="none" stroke="#a76356" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#f3b48b"/><circle cx="94" cy="86" r="8.3" fill="#f3b48b"/><circle cx="33" cy="85" r="13" fill="#192031"/><circle cx="95" cy="85" r="13" fill="#192031"/><circle cx="33" cy="85" r="11" fill="#a46361"/><circle cx="95" cy="85" r="11" fill="#a46361"/></g>
+</svg>

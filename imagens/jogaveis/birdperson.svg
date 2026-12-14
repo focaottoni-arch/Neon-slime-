@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Birdperson">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"></g>
+  <g id="acessorios-posteriores"><path d="M44 89 31 95 18 85 21 81 11 77 15 72 7 64 16 61 9 52 29 57 47 77ZM84 89l13 6 13-10-3-4 10-4-4-5 8-8-9-3 7-9-20 5-18 20Z" fill="#8f6854" stroke="#594759" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 60 42 81m-22-8 21 10m71-23-26 21m22-8-21 10" fill="none" stroke="#d0a377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#5b473b" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#9d7251" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#e1b780" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M48 74 64 88 81 74 76 94 64 102 51 94Z" fill="#c39a64"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#d1a27e" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M37 53 31 39 43 38 45 22 55 31 66 19 73 31 85 22 87 36 97 40 90 53 81 45 73 48 64 42 55 48 47 45Z" fill="#8b6a55" stroke="#594b55" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#332838"/><circle cx="75" cy="56" r="3" fill="#332838"/><path d="M49 51l9 2m13 0 8-2" fill="none" stroke="#644753" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M59 60 64 57 69 60 64 64Z" fill="#caa16c"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#d1a27e"/><circle cx="94" cy="86" r="8.3" fill="#d1a27e"/></g>
+</svg>

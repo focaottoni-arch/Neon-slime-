@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Cauda de Ferro">
+  <g id="emblema"><path d="M29 29 64 12 99 29 114 64 99 99 64 116 29 99 14 64Z" fill="#bcd8ed19" stroke="#bcd8edb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="simbolo" transform="translate(15 15) scale(.765)"><path d="M13 92Q64 97 111 40Q101 82 80 95 53 111 13 92Z" fill="#bcd8edab" stroke="#bcd8ed" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 94Q69 104 109 43" fill="none" stroke="#fff9df" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="raridade"><circle cx="64.0" cy="105" r="2.2" fill="#bcd8ed"/></g>
+</svg>

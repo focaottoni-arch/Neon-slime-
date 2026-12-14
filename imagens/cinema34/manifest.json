@@ -1,0 +1,200 @@
+{
+  "imagens/cinema34/mahoraga/head.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/torso.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/arm_left.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/leg_left.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/arm_right.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/leg_right.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/clothing.svg": {
+    "entity": "mahoraga",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/wheel.svg": {
+    "entity": "mahoraga",
+    "role": "roda independente",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/binding_0.svg": {
+    "entity": "mahoraga",
+    "role": "faixa liberada separadamente",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/binding_1.svg": {
+    "entity": "mahoraga",
+    "role": "faixa liberada separadamente",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/mahoraga/binding_2.svg": {
+    "entity": "mahoraga",
+    "role": "faixa liberada separadamente",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/head.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/torso.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/arm_left.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/leg_left.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/arm_right.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/leg_right.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  },
+  "imagens/cinema34/hakari/clothing.svg": {
+    "entity": "hakari",
+    "role": "articula\u00e7\u00e3o",
+    "pivot": [
+      48,
+      48
+    ],
+    "viewBox": "0 0 96 96",
+    "animation": "Canvas: rotation/translation/opacity",
+    "dependencies": []
+  }
+}

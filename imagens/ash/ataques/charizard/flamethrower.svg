@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Flamethrower">
+  <g id="carregamento"><path d="M5 61l8-7 7 8-7 8Z" fill="#ffbe6380" stroke="#ffbe63" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="62" r="2.6" fill="#fff9df"/></g>
+  <g id="execucao"><path d="M7 69Q19 58 39 55 30 49 38 41 55 48 78 37l14-13 2 12 23-12-6 14 11 4-20 16 21 4-26 12-3 7-21-3-15 9-14-4-17 4-12-9-17-2Z" fill="#f4774a" stroke="#ffbe63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 68Q54 50 102 45L87 57l19 2Q53 80 13 68Z" fill="#ffd779"/><path d="M15 69Q53 59 87 54" fill="none" stroke="#fff9df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="impacto"><path d="M100 57l8-11 1 10 13 1-11 5-1 11-6-8-11 1Z" fill="#ffbe6389" stroke="#fff9df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="particulas"><circle cx="17" cy="59" r="2" fill="#ffbe63b9"/><circle cx="36" cy="37" r="1.8" fill="#ffbe63b9"/><circle cx="51" cy="89" r="2.4" fill="#ffbe63b9"/><circle cx="72" cy="23" r="1.5" fill="#ffbe63b9"/><circle cx="85" cy="93" r="1.7" fill="#ffbe63b9"/><circle cx="102" cy="78" r="2" fill="#ffbe63b9"/><circle cx="115" cy="35" r="1.4" fill="#ffbe63b9"/></g>
+</svg>

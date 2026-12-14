@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Invocação de Gengar">
+  <g id="emblema"><path d="M29 29 64 12 99 29 114 64 99 99 64 116 29 99 14 64Z" fill="#bd9bec19" stroke="#bd9becb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="simbolo" transform="translate(15 15) scale(.765)"><circle cx="73" cy="56" r="28" fill="#bd9bec55"/><circle cx="73" cy="56" r="21" fill="#463a68"/><path d="M24 64Q43 29 74 30T109 58Q104 81 81 82 58 86 36 76 17 70 32 62" fill="#bd9bec45" stroke="#d2bcef" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 69q18-14 35-10 12 4 28-8" fill="none" stroke="#bd9bec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="54" r="9.03" fill="#be83fa"/></g>
+  <g id="raridade"><circle cx="55.0" cy="105" r="2.2" fill="#bd9bec"/><circle cx="64.0" cy="105" r="2.2" fill="#bd9bec"/><circle cx="73.0" cy="105" r="2.2" fill="#bd9bec"/></g>
+</svg>

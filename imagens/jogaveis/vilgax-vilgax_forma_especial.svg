@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Vilgax aprimorado (adaptação)">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#e38a8918"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#e38a89" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M36 66 15 60 21 85 42 93H86l21-8 6-25-21 6Z" fill="#666b6b" stroke="#ad666f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#314c4c" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#535b61" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#aa4d58" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M40 77 64 84 88 77 85 103H43Z" fill="#655763" stroke="#9cb2a7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 83l9 11-9 10-9-10Z" fill="#d97776"/> <path d="M39 78 50 73 58 88 64 84 70 88 79 73 90 78 85 96 64 104 43 96Z" fill="#51666a" stroke="#859b8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 84l9 10-9 6-9-6Z" fill="#a6525f"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#a2c3a4" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"></g>
+  <g id="rosto"><path d="M43 50 57 54 54 59 46 56ZM85 50 71 54 74 59 82 56Z" fill="#eb6c68"/><path d="M48 61Q42 70 52 77M56 62Q51 74 58 81M72 62q5 12-2 19m10-20q6 9-4 16" fill="none" stroke="#496d5b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#a2c3a4"/><circle cx="94" cy="86" r="8.3" fill="#a2c3a4"/></g>
+</svg>

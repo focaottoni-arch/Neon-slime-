@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sung Jin-Woo">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#a08df418"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#a08df4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M44 60 27 67 13 111 50 99 64 111 79 99 115 111 101 67 84 60Z" fill="#271e41" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#262a42" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#302946" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#6f64ac" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M46 74 64 83 82 74 76 98 64 104 52 98Z" fill="#53437e"/><path d="M64 82v16" fill="none" stroke="#af93ef" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#e7b2a4" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"><path d="M36 58 30 42 39 37 33 29 47 30 51 21 59 26 68 19 74 27 87 23 85 34 99 33 91 59 82 48 76 52 70 42 63 53 56 46 47 55Z" fill="#27233d" stroke="#6b5e91" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#a98bf7"/><circle cx="75" cy="56" r="3" fill="#a98bf7"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"><path d="M31 89 9 80 5 72 18 76 36 84Z" fill="#a8adfc" stroke="#6462b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 84 111 76 123 72 118 82 96 90Z" fill="#dcb2ff" stroke="#7853af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#e7b2a4"/><circle cx="94" cy="86" r="8.3" fill="#e7b2a4"/></g>
+</svg>

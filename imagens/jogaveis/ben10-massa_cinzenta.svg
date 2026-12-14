@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ben 10">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#b8db8218"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#b8db82" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#273343" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#4f555f" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#b8db82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"><path d="M48 77H80L84 95 64 103 44 95Z" fill="#4f555f" stroke="#b8db82" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="64" cy="88" r="5" fill="#9de285"/></g>
+  <g id="cabeca"><ellipse cx="64" cy="54" rx="32" ry="25" fill="#a1aaaa"/><ellipse cx="47" cy="55" rx="12" ry="9" fill="#d3e5ae"/><ellipse cx="81" cy="55" rx="12" ry="9" fill="#d3e5ae"/></g>
+  <g id="cabelo"></g>
+  <g id="rosto"><ellipse cx="48" cy="54" rx="10" ry="8" fill="#d6e5a6"/><ellipse cx="80" cy="54" rx="10" ry="8" fill="#d6e5a6"/><circle cx="50" cy="55" r="3.4" fill="#55645c"/><circle cx="78" cy="55" r="3.4" fill="#55645c"/><path d="M59 66l5 1 5-1" fill="none" stroke="#6b7479" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#a1aaaa"/><circle cx="94" cy="86" r="8.3" fill="#a1aaaa"/></g>
+</svg>

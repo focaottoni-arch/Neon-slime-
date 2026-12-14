@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ash-Greninja — Aura Máxima">
+  <g id="emblema"><path d="M29 29 64 12 99 29 114 64 99 99 64 116 29 99 14 64Z" fill="#82dcf319" stroke="#82dcf3b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="simbolo" transform="translate(15 15) scale(.765)"><path d="M8 94Q39 63 79 58M22 103q41-27 65-26" fill="none" stroke="#82dcf3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 12 Q77 16 82 41 L118 49 Q108 67 86 69 L85 102 Q70 98 61 72 L25 69 Q34 52 59 50 Z" fill="#69d9f0a0" stroke="#d8fafa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="59" r="9" fill="#ebfcff"/></g>
+  <g id="raridade"><circle cx="46.0" cy="105" r="2.2" fill="#82dcf3"/><circle cx="55.0" cy="105" r="2.2" fill="#82dcf3"/><circle cx="64.0" cy="105" r="2.2" fill="#82dcf3"/><circle cx="73.0" cy="105" r="2.2" fill="#82dcf3"/><circle cx="82.0" cy="105" r="2.2" fill="#82dcf3"/></g>
+</svg>

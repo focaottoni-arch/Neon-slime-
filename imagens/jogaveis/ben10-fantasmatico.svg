@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ben 10">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#e5b2d618"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#e5b2d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M42 55 23 72 31 105 47 100 63 118 82 100 102 105 108 73 86 55Z" fill="#898298" stroke="#e5b2d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="pernas"></g>
+  <g id="corpo"><path d="M42 74 64 80 86 74 91 94 79 100 73 114 64 104 53 114 47 101 37 98Z" fill="#a99aad" stroke="#655b80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="roupa"><path d="M48 77H80L84 95 64 103 44 95Z" fill="#8e829d" stroke="#e5b2d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="64" cy="88" r="5" fill="#9de285"/></g>
+  <g id="cabeca"><path d="M37 52C37 35 48 27 64 27S91 35 91 52C91 68 80 77 64 77S37 68 37 52Z" fill="#b3adc3" stroke="#192031" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="cabelo"></g>
+  <g id="rosto"><path d="M63 33 60 49 68 61 62 73" fill="none" stroke="#5d526f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="64" cy="54" rx="8" ry="5" fill="#e2a7d6"/><circle cx="64" cy="54" r="2.5" fill="#69416f"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#b3adc3"/><circle cx="94" cy="86" r="8.3" fill="#b3adc3"/></g>
+</svg>

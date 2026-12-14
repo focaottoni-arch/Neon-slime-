@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Equipamento de grama (adaptação)">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#7bd09818"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#7bd098" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><ellipse cx="36" cy="79" rx="12" ry="19" fill="#3a9864"/><ellipse cx="32" cy="79" rx="5" ry="12" fill="#73c884"/></g>
+  <g id="pernas"><path d="M44 95 63 97 62 107Q57 117 44 111 39 109 42 103ZM84 95 65 97 66 107Q71 117 84 111 89 109 86 103Z" fill="#273e68" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="corpo"><path d="M43 77Q64 67 85 77L90 96Q85 107 71 105L64 100 57 105Q43 107 38 96Z" fill="#4e9c70" stroke="#192031" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M45 96Q64 101 83 96" fill="none" stroke="#2082b6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="roupa"> <path d="M47 76 49 86m31-10-2 10" fill="none" stroke="#63bd86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="cabeca"><path d="M35 50Q32 28 37 19 43 17 47 30 63 24 81 30 85 17 92 20 97 32 94 53L92 63Q88 79 65 80 40 79 35 62Z" fill="#f8f9f1" stroke="#77899e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="64" cy="54" rx="21" ry="17" fill="#f6c29f"/></g>
+  <g id="cabelo"></g>
+  <g id="rosto"><circle cx="54" cy="56" r="3" fill="#44313a"/><circle cx="75" cy="56" r="3" fill="#44313a"/><path d="M51 50l6 1m15 0 6-1" fill="none" stroke="#9b5d58" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="acessorios"></g>
+  <g id="armas"><path d="M94 96 111 55 118 48 118 66 101 96Z" fill="#84cc83" stroke="#426e4d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="maos"><circle cx="34" cy="87" r="10" fill="#192031"/><circle cx="94" cy="87" r="10" fill="#192031"/><circle cx="34" cy="86" r="8.3" fill="#f6c29f"/><circle cx="94" cy="86" r="8.3" fill="#f6c29f"/></g>
+</svg>

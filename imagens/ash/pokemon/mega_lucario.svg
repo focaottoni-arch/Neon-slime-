@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Mega Lucario">
+  <g id="sombra"><ellipse cx="64" cy="115" rx="36" ry="6" fill="#1016276b"/></g>
+  <g id="aura"><path d="M25 37l-8 19 6 9-10 15m88-43 9 19-6 9 11 15" fill="none" stroke="#8cdbff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 94l-7 7m93-7 7 7" fill="none" stroke="#b8ecff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="apendices"><path d="M44 46 23 58l-7 28 16-7 20-26m31-7 21 12 7 28-16-7-20-26" fill="#2e3f74" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 77l-3 9 16-7 2-5m75 3 2 9-16-7-2-5Z" fill="#e36d6d"/></g>
+  <g id="pernas"><path d="M42 88l20 8-6 14H32q1-11 10-22Zm43 0-20 8 6 14h25q-2-11-11-22Z" fill="#3b4770" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 104l21-2 3 6-22 2Zm61 0-21-2-3 6 22 2Z" fill="#d65b64"/></g>
+  <g id="corpo"><path d="M40 66l12 1 12-5 12 5 12-1 8 23-12 15-20-7-20 7-12-15Z" fill="#487eb5" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 70l10 1 9-8 9 8 10-1-3 12 5 8-12 5-9-4-9 4-12-5 5-8Z" fill="#eddbb6" stroke="#20283d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 76l7 11-7 5-7-5Z" fill="#c2d6e6"/></g>
+  <g id="bracos"><path d="M41 72l-16 7-4 13 13 3 13-13m39-10 16 7 4 13-13 3-13-13" fill="#4d86be" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 88l13 3-1 6-14-4m86-5-13 3 1 6 14-4Z" fill="#d65b64"/><path d="M29 84l-10-5 7 11m73-6 10-5-7 11Z" fill="#d8dfeb"/></g>
+  <g id="orelhas"><path d="M42 47 32 13l11 4 14 27m28 3 10-34-11 4-14 27" fill="#4d87c1" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 23l12 20-7-1Zm47 0L75 43l7-1Z" fill="#2e3c69"/></g>
+  <g id="cabeca"><path d="M38 50q2-17 26-19 24 2 26 19l-3 11-12 13H53L41 61Z" fill="#5895c6" stroke="#20283d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M41 49l20 6-8 9-11-5m45-10-20 6 8 9 11-5Z" fill="#313d66"/></g>
+  <g id="rosto"><path d="M45 50l14 5-9 3Zm38 0-14 5 9 3Z" fill="#f38e82"/><path d="M59 62h10l-5 5Z" fill="#20283d"/></g>
+</svg>

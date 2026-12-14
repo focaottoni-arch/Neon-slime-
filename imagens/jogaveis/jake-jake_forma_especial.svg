@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Forma Gigante">
+  <g id="sombra"><ellipse cx="64" cy="114" rx="34" ry="6" fill="#111a2a66"/></g>
+  <g id="efeitos"><ellipse cx="64" cy="67" rx="51" ry="50" fill="#ffd78418"/><path d="M13 80Q3 59 22 38M106 41Q122 55 115 78M32 21Q48 11 61 14" fill="none" stroke="#ffd784" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g id="acessorios-posteriores"><path d="M92 88Q109 92 108 78" fill="none" stroke="#f6ae2c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="pernas"></g>
+  <g id="corpo"><path d="M31 84Q31 68 42 62Q65 54 86 64 97 73 97 87L94 102Q88 111 78 111L69 103 59 103 50 111Q40 111 34 103Z" fill="#f6ae2c" stroke="#7c4a2c" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="roupa"></g>
+  <g id="cabeca"><path d="M37 63Q33 45 45 35 55 27 64 28 83 28 90 42L92 63Q91 72 81 77H46Q37 73 37 63Z" fill="#f6ae2c" stroke="#9f602c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="cabelo"></g>
+  <g id="rosto"><ellipse cx="53" cy="53" rx="9" ry="10" fill="#fffaf0"/><ellipse cx="75" cy="53" rx="9" ry="10" fill="#fffaf0"/><circle cx="54" cy="54" r="3.7" fill="#202537"/><circle cx="74" cy="54" r="3.7" fill="#202537"/><path d="M52 63Q52 56 64 58 76 56 76 63 74 70 66 66L64 70 61 66Q54 69 52 63Z" fill="#ffcc64" stroke="#8a5b34" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="64" cy="60" r="2.6" fill="#202537"/></g>
+  <g id="acessorios"><ellipse cx="39" cy="62" rx="6" ry="9" fill="#e39a29"/><ellipse cx="89" cy="62" rx="6" ry="9" fill="#e39a29"/></g>
+  <g id="armas"></g>
+  <g id="maos"><circle cx="34" cy="87" r="9" fill="#202537"/><circle cx="34" cy="86" r="7.4" fill="#f6ae2c"/><circle cx="94" cy="87" r="9" fill="#202537"/><circle cx="94" cy="86" r="7.4" fill="#f6ae2c"/></g>
+</svg>

@@ -1,0 +1,210 @@
+{
+  "luck": {
+    "path": "imagens/build34/luck.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "damage": {
+    "path": "imagens/build34/damage.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "speed": {
+    "path": "imagens/build34/speed.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "range": {
+    "path": "imagens/build34/range.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "area": {
+    "path": "imagens/build34/area.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "hp": {
+    "path": "imagens/build34/hp.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "regen": {
+    "path": "imagens/build34/regen.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "defense": {
+    "path": "imagens/build34/defense.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "leech": {
+    "path": "imagens/build34/leech.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "move": {
+    "path": "imagens/build34/move.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "magnet": {
+    "path": "imagens/build34/magnet.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "xp": {
+    "path": "imagens/build34/xp.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "cooldown": {
+    "path": "imagens/build34/cooldown.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "critical": {
+    "path": "imagens/build34/critical.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "duration": {
+    "path": "imagens/build34/duration.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "repeat": {
+    "path": "imagens/build34/repeat.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "killheal": {
+    "path": "imagens/build34/killheal.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "evolution": {
+    "path": "imagens/build34/evolution.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "summon": {
+    "path": "imagens/build34/summon.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "control": {
+    "path": "imagens/build34/control.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "projectile": {
+    "path": "imagens/build34/projectile.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "transform": {
+    "path": "imagens/build34/transform.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "special": {
+    "path": "imagens/build34/special.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "conditional": {
+    "path": "imagens/build34/conditional.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "elemental": {
+    "path": "imagens/build34/elemental.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  },
+  "synergy": {
+    "path": "imagens/build34/synergy.svg",
+    "pivot": [
+      48,
+      48
+    ],
+    "role": "tipagem"
+  }
+}
