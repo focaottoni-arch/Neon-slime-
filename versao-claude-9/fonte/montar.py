@@ -52,6 +52,7 @@ ds("        for (const h of hazards)\n","""        const visualTime = performanc
         finally { v9End(); }
         v9Under();
 """+al+"""        v9DrawCorpses();
+        b9Under();
         v9Particles(true);
         v9FX = 1;
         for (const h of hazards)
@@ -59,15 +60,22 @@ ds("        for (const h of hazards)\n","""        const visualTime = performanc
 ds("        for (const cast of combatCasts)\n","        v9FX = 0;\n        for (const cast of combatCasts)\n")
 ds("        shadow51DrawWorld();\n        const visualTime = performance.now() / 1000;\n","        shadow51DrawWorld();\n")
 ds("const paint = () => { var _a; if (e.immortal33)","const paint9 = () => { var _a; if (e.immortal33)")
-ds("(e.regional ? drawRegional : e.late ? drawLateCreature : e.goblin ? drawGoblin : e.wolf ? drawWolf : drawSlime)(e); };","e.regional ? drawRegional(e) : e.late ? v9Baked(e, drawLateCreature, e.late) : e.goblin ? v9Baked(e, drawGoblin, e.goblin) : e.wolf ? v9Baked(e, drawWolf, e.wolf) : drawSlime(e); }, paint = () => { v9Track(e, paint9); v9Body(e, paint9); };")
+ds("(e.regional ? drawRegional : e.late ? drawLateCreature : e.goblin ? drawGoblin : e.wolf ? drawWolf : drawSlime)(e); };","e.regional ? drawRegional(e) : e.late ? v9Baked(e, drawLateCreature, e.late) : e.goblin ? v9Baked(e, drawGoblin, e.goblin) : e.wolf ? v9Baked(e, drawWolf, e.wolf) : drawSlime(e); }, paint = () => { v9Track(e, paint9); b9Charge(e); v9Body(e, paint9); };")
 ds("        if (player.hp > 0 || (!teamActive()","""        v9Over();
         v9Particles(false);
         if (player.hp > 0 || (!teamActive()""")
 ds("            drawPlayer();\n","            v9Hero(drawPlayer);\n        for (const e of effects)\n            if (("+txt+") && visible(e))\n                drawCombatEffect(e, visualTime);\n")
-ds("    if (combatStatus.get(player, 'blind')) {","    v9Air();\n    if (combatStatus.get(player, 'blind')) {")
-s=s[:i]+"\n"+(here/'visual9.js').read_text('utf8')+"globalThis.__v9Disc = (x, y, r, c) => v9FX && v9Disc(x, y, r, r, c);\n"+d+s[j:]
+ds("    if (combatStatus.get(player, 'blind')) {","    v9Air();\n    b9Banner();\n    if (combatStatus.get(player, 'blind')) {")
+s=s[:i]+"\n"+(here/'visual9.js').read_text('utf8')+(here/'chefes9.js').read_text('utf8')+"globalThis.__v9Disc = (x, y, r, c) => v9FX && v9Disc(x, y, r, r, c);\n"+d+s[j:]
 # arena do caos usa a mesma camada contida
 sub("} for (const a of s.actors)\n    if (a.hp > 0)\n        a.engine.draw(ctx, 1, 1);","} v9Begin(); try { for (const a of s.actors)\n    if (a.hp > 0)\n        a.engine.draw(ctx, 1, 1); } finally { v9End(); } v9Under();")
+# golpes especiais dos chefes
+sub("            if (enemy.shadow51) {\n                shadow51Act(","            b9Act(enemy, dt * difficulty.pace * bossCadence612(enemy));\n            if (enemy.shadow51) {\n                shadow51Act(")
+sub("        combatEncounters.tick(baseEnemyDt);\n        shibuyaTickCasts","        b9Tick(baseEnemyDt);\n        combatEncounters.tick(baseEnemyDt);\n        shibuyaTickCasts")
+sub("const recycle = h => { h.action = null; h.owner = null;","const recycle = h => { h.action = null; h.owner = null; h.b9 = null; h.spin = 0; h.follow = h.sky = h.big = h.v9hit = 0;")
+sub("function drawCast(ctx, h) {\n","function drawCast(ctx, h) {\n    if ((h.b9 || h.owner && h.owner.boss) && globalThis.__b9Draw) return globalThis.__b9Draw(ctx, h, () => (0, ooo_js_1.drawOooCastArt)(ctx, h, h.time > 0));\n")
+# redesenha na hora ao mudar o tamanho: sem quadro vazio
+sub("        moveCamera();\n        if ($('pauseDialog').open)\n            draw();","        moveCamera();\n        if ($('pauseDialog').open || mode === 'play')\n            draw();")
 # menu e quadro
 sub("""        if (!menuCanvasClean) {
             ctx.fillStyle = '#14262d';""","""        v9Menu(now);
@@ -75,7 +83,7 @@ sub("""        if (!menuCanvasClean) {
             ctx.fillStyle = '#14262d';""")
 first("    const cost = performance.now() - begin;\n    trackFrame(cost);","    const cost = performance.now() - begin;\n    if (player) v9Budget(cost);\n    trackFrame(cost);")
 sub('<div id="overlay"></div>','<canvas id="menu9" aria-hidden="true"></canvas><div id="overlay"></div>')
-sub("ARENA SURVIVAL · 8.0","Versão Claude 9.0")
+sub("ARENA SURVIVAL · 8.0","Versão Claude 9.1")
 sub("<title>NEON SLIME 8.0 — Arena</title>",'<title>Neon Slime 9</title>\n<meta name="claude:search" content="Jogo de sobrevivência em arena visto de cima, com slimes, goblins e chefes em ondas. A pessoa escolhe um herói, anda, desvia, coleta cristais e escolhe cartas de evolução. Tem 50 ondas, Boss Rush e uma arena de batalhas personalizadas. Visual neon colorido, com toque ou teclado. Survivor-like, roguelike, action game.">')
 font=base64.b64encode((here/'lilita-one.woff2').read_bytes()).decode()
 css="<style>\n@font-face{font-family:'Lilita One';src:url(data:font/woff2;base64,"+font+") format('woff2');font-display:swap}\n"+(here/'visual9.css').read_text('utf8')+"</style>\n"
