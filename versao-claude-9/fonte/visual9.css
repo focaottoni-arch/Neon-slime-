@@ -1,0 +1,54 @@
+/* NEON SLIME 9 · interface */
+:root{--gel:#73ffd0;--gel2:#1fb89a;--uva:#1b1746;--uva2:#2c2468;--noite:#0d1033;--mel:#ffd44d;--rosa:#ff7ac0;--papel:#f6fff9;--t9:"Lilita One",Impact,system-ui,sans-serif}
+body{background:var(--noite)}
+#menu9{position:absolute;inset:0;width:100%;height:100%;display:block}
+.game-root.in-run #menu9{display:none}
+.game-root:not(.in-run) #overlay{background:#0d1033b8!important}
+.game-root:not(.in-run) #overlay:has(.neon-home){background:linear-gradient(90deg,#0d103300 38%,#0d1033a8 72%)!important}
+:is(#overlay,#pauseDialog,#inventoryPanel) :is(h1,h2,h3){font-family:var(--t9);font-weight:400;letter-spacing:.01em}
+.neon-home .neon-brand h1{font-family:var(--t9)!important;font-weight:400!important;font-size:clamp(34px,7.4vw,84px)!important;line-height:.88;letter-spacing:0!important;color:var(--papel);text-shadow:0 4px 0 #0a2a38,0 10px 26px #0008;text-align:center}
+.neon-home .neon-brand h1 i{display:block;font-style:normal;color:var(--gel);text-shadow:0 4px 0 #0b4a4c,0 0 32px #73ffd088}
+.neon-home .neon-brand small{letter-spacing:.02em!important;font:700 15px system-ui;color:#cfeee6!important}
+.neon-home .neon-brand img{transform-origin:50% 94%;animation:gel9 1.9s ease-in-out infinite;filter:drop-shadow(0 0 24px #73ffd077)}
+@keyframes gel9{0%,100%{transform:scale(1.05,.95)}45%{transform:translateY(-9px) scale(.95,1.07)}70%{transform:scale(1.02,.99)}}
+.neon-home .mode-tile{border:0!important;border-radius:16px 16px 20px 20px!important;padding:10px 18px!important;text-align:left!important;justify-items:start;color:#062a2b!important;background:linear-gradient(#a8ffe2,var(--gel) 46%,#35d3ae)!important;box-shadow:0 5px 0 #0f7568,0 12px 24px #0006,inset 0 2px 0 #fff9!important;transition:transform .13s,filter .13s}
+.neon-home .mode-tile b{font:400 clamp(17px,2.5vw,27px)/1 var(--t9)!important;letter-spacing:.01em}
+.neon-home .mode-tile span{font-weight:700;font-size:13px!important;opacity:.86}
+.neon-home #rush39{color:#3f2200!important;background:linear-gradient(#fff0ae,var(--mel) 46%,#f5a93a)!important;box-shadow:0 5px 0 #a35c12,0 12px 24px #0006,inset 0 2px 0 #fff9!important}
+.neon-home #chaos45Open{color:#470d31!important;background:linear-gradient(#ffc6e4,var(--rosa) 46%,#e8509f)!important;box-shadow:0 5px 0 #96295f,0 12px 24px #0006,inset 0 2px 0 #fff9!important}
+.neon-home #multiPlay{color:#240d55!important;background:linear-gradient(#dfd0ff,#b190ff 46%,#8a63ea)!important;box-shadow:0 5px 0 #4c2f9b,0 12px 24px #0006,inset 0 2px 0 #fff9!important}
+.neon-home button:not(.mode-tile){background:#1b1746d9!important;border:0!important;border-radius:12px!important;box-shadow:0 3px 0 #0a0826!important;color:var(--papel)!important;font:400 16px/1.1 var(--t9)!important}
+@media(hover:hover){.neon-home button:hover{transform:translateY(-3px);filter:brightness(1.08)}#overlay button.secondary:hover{filter:brightness(1.18)}}
+#overlay button:active,#pauseDialog button:active{transform:translateY(3px) scale(.985);filter:brightness(.94)}
+:is(#overlay,#pauseDialog) button:focus-visible{outline:3px solid var(--mel)!important;outline-offset:2px}
+#overlay button.primary,#pauseDialog button.primary{font:400 17px/1.1 var(--t9)!important;border:0!important;border-radius:13px!important;box-shadow:0 4px 0 #0007,inset 0 2px 0 #fff6!important}
+.game-root #overlay button.secondary:not(.picked){border-color:#4b44a0!important}
+.game-root:not(.in-run) #overlay:not(:has(.neon-home)) button.secondary{background-color:#211c55!important}
+#pauseDialog{background:linear-gradient(#262060,#14123a)!important;border:2px solid #5b52bd!important;border-radius:20px!important;box-shadow:0 24px 60px #000a!important}
+/* partida */
+.game-root.in-run .meter{background:#0d1033d0!important;border:0!important;border-radius:10px!important;padding:4px 8px!important;font-weight:800}
+.game-root.in-run .meter progress{appearance:none;-webkit-appearance:none;width:100%;height:9px!important;border:0;border-radius:6px;overflow:hidden;background:#05071c}
+.meter progress::-webkit-progress-bar{background:#05071c}
+.meter progress::-webkit-progress-value{border-radius:6px;transition:width .22s ease-out;background:linear-gradient(#c8ffe9,var(--gel) 45%,var(--gel2))}
+.meter progress::-moz-progress-bar{border-radius:6px;background:var(--gel)}
+#health::-webkit-progress-value{background:linear-gradient(#ffc0cb,#ff5f7e 45%,#cf2c55)}#health::-moz-progress-bar{background:#ff5f7e}
+#bossHud{font-family:var(--t9);text-shadow:0 2px 0 #14081f}
+#bossLife{appearance:none;-webkit-appearance:none;height:14px!important;border-radius:8px;overflow:hidden;background:#1b0a26;border:2px solid #14081f}
+#bossLife::-webkit-progress-bar{background:#1b0a26}#bossLife::-webkit-progress-value{background:linear-gradient(#ffe39a,#ff8a4d 45%,#d63a5e);transition:width .25s}#bossLife::-moz-progress-bar{background:#ff8a4d}
+.game-root.in-run :is(#hud,#enemyCount){font-family:var(--t9);font-weight:400;background:#0d1033d0!important;border:0!important;border-radius:9px}
+.game-root.in-run :is(#pauseRun,#autoWave,#skip,#exitTraining){background:#1b1746e0!important;border:0!important;border-radius:10px!important;box-shadow:0 2px 0 #0a0826;font-weight:800}
+.game-root.in-run .queue-panel{background:#0d1033d0!important;border:0!important;border-radius:12px!important}
+.game-root.in-run #map{background:#0d1033d0!important;border-radius:12px!important}
+.game-root .stick{border:2px solid #73ffd088!important;background:radial-gradient(#73ffd018,#0d103366)!important;box-shadow:none!important}
+.game-root .knob{background:radial-gradient(circle at 36% 28%,#e5fff6,var(--gel) 42%,var(--gel2))!important;box-shadow:0 3px 8px #0008!important}
+@media(prefers-reduced-motion:reduce){.neon-home .neon-brand img{animation:none}.neon-home .mode-tile{transition:none}}
+/* correções do 8.0: painel de cartas mais largo que a área e botão espremido em pé */
+main.game-root.in-run #overlay.reward-open .reward-panel{width:100%!important;max-width:100%!important;box-sizing:border-box!important;background:linear-gradient(#241e5af5,#12103af5)!important;border:2px solid #5b52bd!important;border-radius:16px!important}
+main.game-root.in-run #overlay.reward-open .cards{min-width:0;width:100%!important;box-sizing:border-box!important}
+main.game-root.in-run #overlay.reward-open .cards>.card{min-width:0;max-width:100%;transition:transform .12s,filter .12s}
+@media(hover:hover){main.game-root.in-run #overlay.reward-open .cards>.card:hover{transform:translateY(-3px);filter:brightness(1.14)}}
+.reward-panel .cards .card .b34choose{background:linear-gradient(#a8ffe2,var(--gel) 50%,#35d3ae)!important;color:#062a2b!important;border:0!important;border-radius:9px!important;font:400 14px/1.2 var(--t9)}
+@media(orientation:portrait){.reward-panel .cards .card .b34choose{grid-column:1/-1!important;min-height:34px;align-content:center}}
+@media(orientation:landscape) and (min-height:520px){.neon-home .home-actions{gap:14px!important}.neon-home .neon-modes{gap:14px!important}.neon-home .mode-tile{min-height:66px!important}.neon-home .neon-nav{grid-template-columns:1fr 1fr!important;gap:10px!important}.neon-home .neon-nav button{min-height:42px!important}.neon-home .neon-brand img{width:clamp(120px,34vh,250px)!important}}
+@media(orientation:landscape) and (max-height:519px){.neon-home .neon-nav{grid-template-columns:1fr 1fr!important}.neon-home .mode-tile{padding:5px 14px!important;min-height:38px!important}.neon-home .mode-tile b{font-size:17px!important}.neon-home .home-actions,.neon-home .neon-modes{gap:9px!important}}
+main.game-root.in-run.viewport52-landscape #overlay.reward-open.reward-open:not(.live-draft) .reward-panel,main.game-root.in-run.viewport52-landscape #overlay.reward-open.reward-open.live-draft .reward-panel{width:100%!important;max-width:100%!important}
